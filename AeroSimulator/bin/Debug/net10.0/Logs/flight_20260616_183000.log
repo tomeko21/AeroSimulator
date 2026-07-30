@@ -1,0 +1,683 @@
+[18:30:01] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[18:30:02] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[18:30:03] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[18:30:03] [Info] [Aircraft] State transitioned from [GROUND] to [TAXI]
+[18:30:04] [Low] [Telemetry] ALT: 0ft | SPD: 20kts | HDG: 360° | PITCH: 0.0°
+[18:30:05] [Low] [Telemetry] ALT: 0ft | SPD: 26kts | HDG: 360° | PITCH: 0.0°
+[18:30:06] [Low] [Telemetry] ALT: 0ft | SPD: 36kts | HDG: 360° | PITCH: 0.0°
+[18:30:07] [Low] [Telemetry] ALT: 0ft | SPD: 79kts | HDG: 360° | PITCH: 0.0°
+[18:30:08] [Info] [Aircraft] State transitioned from [TAXI] to [TAKEOFF]
+[18:30:08] [Low] [Telemetry] ALT: 9ft | SPD: 169kts | HDG: 360° | PITCH: 7.5°
+[18:30:09] [Info] [Aircraft] State transitioned from [TAKEOFF] to [CLIMB]
+[18:30:09] [Low] [Telemetry] ALT: 92ft | SPD: 247kts | HDG: 360° | PITCH: 9.5°
+[18:30:10] [Critical] [Aircraft] MAYDAY: Emergency state declared.
+[18:30:10] [Critical] [Anomalies] MAYDAY, MAYDAY, MAYDAY! Emergency state declared.
+[18:30:10] [Info] [Aircraft] State transitioned from [CLIMB] to [EMERGENCY]
+[18:30:10] [Critical] [Anomalies] CRITICAL: FLIGHT ENVELOPE COMPROMISED. MANUAL CONTROL ONLY.
+[18:30:10] [Info] [Aircraft] State transitioned from [EMERGENCY] to [CRITICAL]
+[18:30:10] [Low] [Telemetry] ALT: 145ft | SPD: 288kts | HDG: 360° | PITCH: 9.5°
+[18:30:11] [Low] [Telemetry] ALT: 193ft | SPD: 316kts | HDG: 360° | PITCH: 9.5°
+[18:30:12] [Low] [Telemetry] ALT: 245ft | SPD: 339kts | HDG: 360° | PITCH: 9.5°
+[18:30:13] [Low] [Telemetry] ALT: 301ft | SPD: 358kts | HDG: 360° | PITCH: 9.5°
+[18:30:14] [Low] [Telemetry] ALT: 359ft | SPD: 373kts | HDG: 360° | PITCH: 9.5°
+[18:30:15] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:15] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:15] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:15] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:15] [Low] [Telemetry] ALT: 419ft | SPD: 386kts | HDG: 360° | PITCH: 9.5°
+[18:30:16] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:16] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:16] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:16] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:16] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:16] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:16] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:16] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:16] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:16] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:16] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:16] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:16] [Low] [Telemetry] ALT: 481ft | SPD: 396kts | HDG: 360° | PITCH: 9.5°
+[18:30:17] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:17] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:17] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:17] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:17] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:17] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:17] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:17] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:17] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:17] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:17] [Low] [Telemetry] ALT: 544ft | SPD: 404kts | HDG: 360° | PITCH: 9.5°
+[18:30:17] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:17] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:18] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:18] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:18] [Low] [Telemetry] ALT: 609ft | SPD: 411kts | HDG: 360° | PITCH: 9.5°
+[18:30:19] [Low] [Telemetry] ALT: 674ft | SPD: 417kts | HDG: 360° | PITCH: 9.5°
+[18:30:20] [Low] [Telemetry] ALT: 741ft | SPD: 421kts | HDG: 360° | PITCH: 9.5°
+[18:30:21] [Low] [Telemetry] ALT: 808ft | SPD: 425kts | HDG: 360° | PITCH: 9.5°
+[18:30:22] [Low] [Telemetry] ALT: 862ft | SPD: 428kts | HDG: 360° | PITCH: 5.5°
+[18:30:23] [Low] [Telemetry] ALT: 942ft | SPD: 430kts | HDG: 360° | PITCH: 17.5°
+[18:30:24] [Low] [Telemetry] ALT: 1115ft | SPD: 432kts | HDG: 360° | PITCH: 29.5°
+[18:30:25] [Low] [Telemetry] ALT: 1385ft | SPD: 434kts | HDG: 360° | PITCH: 43.5°
+[18:30:26] [Low] [Telemetry] ALT: 1711ft | SPD: 435kts | HDG: 360° | PITCH: 45.0°
+[18:30:27] [Low] [Telemetry] ALT: 2038ft | SPD: 437kts | HDG: 360° | PITCH: 45.0°
+[18:30:29] [Low] [Telemetry] ALT: 2366ft | SPD: 437kts | HDG: 360° | PITCH: 45.0°
+[18:30:30] [Low] [Telemetry] ALT: 2694ft | SPD: 438kts | HDG: 360° | PITCH: 45.0°
+[18:30:31] [Low] [Telemetry] ALT: 3023ft | SPD: 439kts | HDG: 360° | PITCH: 45.0°
+[18:30:32] [Low] [Telemetry] ALT: 3352ft | SPD: 439kts | HDG: 360° | PITCH: 45.0°
+[18:30:33] [Low] [Telemetry] ALT: 3682ft | SPD: 440kts | HDG: 360° | PITCH: 45.0°
+[18:30:34] [Low] [Telemetry] ALT: 4012ft | SPD: 440kts | HDG: 360° | PITCH: 45.0°
+[18:30:35] [Low] [Telemetry] ALT: 4342ft | SPD: 440kts | HDG: 360° | PITCH: 45.0°
+[18:30:36] [Low] [Telemetry] ALT: 4672ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:37] [Low] [Telemetry] ALT: 5003ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:38] [Low] [Telemetry] ALT: 5333ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:39] [Low] [Telemetry] ALT: 5664ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:40] [Low] [Telemetry] ALT: 5995ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:41] [Low] [Telemetry] ALT: 6326ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:42] [Low] [Telemetry] ALT: 6656ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:43] [Low] [Telemetry] ALT: 6987ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:44] [Low] [Telemetry] ALT: 7318ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:45] [Low] [Telemetry] ALT: 7649ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:45] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:30:45] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:30:46] [Low] [Telemetry] ALT: 7980ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:47] [Low] [Telemetry] ALT: 8311ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:48] [Low] [Telemetry] ALT: 8635ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:49] [Low] [Telemetry] ALT: 8966ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:50] [Low] [Telemetry] ALT: 9297ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:51] [Low] [Telemetry] ALT: 9628ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:52] [Low] [Telemetry] ALT: 9959ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:53] [Low] [Telemetry] ALT: 10291ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:54] [Low] [Telemetry] ALT: 10622ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:55] [Low] [Telemetry] ALT: 10953ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:56] [Low] [Telemetry] ALT: 11284ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:57] [Low] [Telemetry] ALT: 11615ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:58] [Low] [Telemetry] ALT: 11946ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:30:59] [Low] [Telemetry] ALT: 12277ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:00] [Low] [Telemetry] ALT: 12608ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:01] [Low] [Telemetry] ALT: 12939ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:02] [Low] [Telemetry] ALT: 13271ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:03] [Low] [Telemetry] ALT: 13602ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:04] [Low] [Telemetry] ALT: 13933ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:05] [Low] [Telemetry] ALT: 14264ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:06] [Low] [Telemetry] ALT: 14595ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:07] [Low] [Telemetry] ALT: 14926ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:08] [Low] [Telemetry] ALT: 15257ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:09] [Low] [Telemetry] ALT: 15588ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:10] [Low] [Telemetry] ALT: 15920ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:11] [Low] [Telemetry] ALT: 16251ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:12] [Low] [Telemetry] ALT: 16582ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:13] [Low] [Telemetry] ALT: 16913ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:14] [Low] [Telemetry] ALT: 17244ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:15] [Low] [Telemetry] ALT: 17575ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:16] [Low] [Telemetry] ALT: 17906ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:17] [Low] [Telemetry] ALT: 18237ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:18] [Low] [Telemetry] ALT: 18569ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:19] [Low] [Telemetry] ALT: 18900ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:20] [Low] [Telemetry] ALT: 19231ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:21] [Low] [Telemetry] ALT: 19562ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:22] [Low] [Telemetry] ALT: 19893ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[18:31:23] [Info] [Anomalies] WEATHER UPDATE: FOG
+[18:31:23] [Low] [Telemetry] ALT: 19956ft | SPD: 418kts | HDG: 360° | PITCH: 2.0°
+[18:31:24] [Low] [Telemetry] ALT: 19970ft | SPD: 423kts | HDG: 360° | PITCH: 2.0°
+[18:31:25] [Low] [Telemetry] ALT: 19970ft | SPD: 400kts | HDG: 360° | PITCH: 2.0°
+[18:31:26] [Low] [Telemetry] ALT: 19968ft | SPD: 383kts | HDG: 360° | PITCH: 2.0°
+[18:31:27] [Low] [Telemetry] ALT: 19981ft | SPD: 394kts | HDG: 360° | PITCH: 2.0°
+[18:31:28] [Low] [Telemetry] ALT: 19984ft | SPD: 403kts | HDG: 360° | PITCH: -2.0°
+[18:31:29] [Low] [Telemetry] ALT: 19988ft | SPD: 410kts | HDG: 360° | PITCH: 6.0°
+[18:31:30] [Low] [Telemetry] ALT: 20078ft | SPD: 416kts | HDG: 360° | PITCH: 20.0°
+[18:31:31] [Low] [Telemetry] ALT: 20267ft | SPD: 420kts | HDG: 360° | PITCH: 32.0°
+[18:31:33] [Low] [Telemetry] ALT: 20541ft | SPD: 424kts | HDG: 360° | PITCH: 44.0°
+[18:31:34] [Low] [Telemetry] ALT: 20860ft | SPD: 427kts | HDG: 360° | PITCH: 45.0°
+[18:31:35] [Low] [Telemetry] ALT: 21181ft | SPD: 430kts | HDG: 360° | PITCH: 45.0°
+[18:31:36] [Low] [Telemetry] ALT: 21505ft | SPD: 432kts | HDG: 360° | PITCH: 45.0°
+[18:31:37] [Low] [Telemetry] ALT: 21829ft | SPD: 434kts | HDG: 360° | PITCH: 45.0°
+[18:31:38] [Low] [Telemetry] ALT: 22155ft | SPD: 435kts | HDG: 360° | PITCH: 45.0°
+[18:31:39] [Low] [Telemetry] ALT: 22482ft | SPD: 436kts | HDG: 360° | PITCH: 45.0°
+[18:31:40] [Low] [Telemetry] ALT: 22810ft | SPD: 437kts | HDG: 360° | PITCH: 45.0°
+[18:31:41] [Low] [Telemetry] ALT: 23138ft | SPD: 438kts | HDG: 360° | PITCH: 45.0°
+[18:31:42] [Low] [Telemetry] ALT: 23467ft | SPD: 439kts | HDG: 360° | PITCH: 45.0°
+[18:31:42] [Info] [Aircraft] State transitioned from [CRITICAL] to [LANDING]
+[18:31:42] [Info] [Aircraft] State transitioned from [LANDING] to [CLIMB]
+[18:31:43] [Low] [Telemetry] ALT: 23812ft | SPD: 398kts | HDG: 360° | PITCH: 45.0°
+[18:31:44] [Low] [Telemetry] ALT: 24140ft | SPD: 348kts | HDG: 360° | PITCH: 45.0°
+[18:31:45] [Low] [Telemetry] ALT: 24434ft | SPD: 308kts | HDG: 360° | PITCH: 45.0°
+[18:31:46] [Low] [Telemetry] ALT: 24701ft | SPD: 275kts | HDG: 360° | PITCH: 45.0°
+[18:31:47] [Low] [Telemetry] ALT: 24951ft | SPD: 268kts | HDG: 360° | PITCH: 45.0°
+[18:31:48] [Low] [Telemetry] ALT: 25216ft | SPD: 306kts | HDG: 360° | PITCH: 45.0°
+[18:31:49] [Low] [Telemetry] ALT: 25512ft | SPD: 344kts | HDG: 360° | PITCH: 45.0°
+[18:31:50] [Low] [Telemetry] ALT: 25833ft | SPD: 375kts | HDG: 360° | PITCH: 45.0°
+[18:31:51] [Low] [Telemetry] ALT: 26176ft | SPD: 401kts | HDG: 360° | PITCH: 45.0°
+[18:31:52] [Low] [Telemetry] ALT: 26535ft | SPD: 422kts | HDG: 360° | PITCH: 45.0°
+[18:31:53] [Low] [Telemetry] ALT: 26909ft | SPD: 439kts | HDG: 360° | PITCH: 45.0°
+[18:31:54] [Low] [Telemetry] ALT: 27294ft | SPD: 453kts | HDG: 360° | PITCH: 45.0°
+[18:31:55] [Low] [Telemetry] ALT: 27688ft | SPD: 464kts | HDG: 360° | PITCH: 45.0°
+[18:31:56] [Low] [Telemetry] ALT: 28090ft | SPD: 473kts | HDG: 360° | PITCH: 45.0°
+[18:31:57] [Low] [Telemetry] ALT: 28499ft | SPD: 481kts | HDG: 360° | PITCH: 45.0°
+[18:31:58] [Low] [Telemetry] ALT: 28912ft | SPD: 487kts | HDG: 360° | PITCH: 45.0°
+[18:31:59] [Low] [Telemetry] ALT: 29330ft | SPD: 492kts | HDG: 360° | PITCH: 45.0°
+[18:32:00] [Low] [Telemetry] ALT: 29751ft | SPD: 496kts | HDG: 360° | PITCH: 45.0°
+[18:32:01] [Low] [Telemetry] ALT: 30175ft | SPD: 500kts | HDG: 360° | PITCH: 45.0°
+[18:32:02] [Low] [Telemetry] ALT: 30601ft | SPD: 503kts | HDG: 360° | PITCH: 45.0°
+[18:32:03] [Low] [Telemetry] ALT: 31029ft | SPD: 505kts | HDG: 360° | PITCH: 45.0°
+[18:32:04] [Low] [Telemetry] ALT: 31458ft | SPD: 507kts | HDG: 360° | PITCH: 45.0°
+[18:32:05] [Low] [Telemetry] ALT: 31889ft | SPD: 508kts | HDG: 360° | PITCH: 45.0°
+[18:32:06] [Low] [Telemetry] ALT: 32320ft | SPD: 509kts | HDG: 360° | PITCH: 45.0°
+[18:32:07] [Low] [Telemetry] ALT: 32753ft | SPD: 510kts | HDG: 360° | PITCH: 45.0°
+[18:32:08] [Low] [Telemetry] ALT: 33186ft | SPD: 511kts | HDG: 360° | PITCH: 45.0°
+[18:32:09] [Low] [Telemetry] ALT: 33620ft | SPD: 512kts | HDG: 360° | PITCH: 45.0°
+[18:32:10] [Low] [Telemetry] ALT: 34054ft | SPD: 513kts | HDG: 360° | PITCH: 45.0°
+[18:32:11] [Low] [Telemetry] ALT: 34489ft | SPD: 513kts | HDG: 360° | PITCH: 45.0°
+[18:32:12] [Low] [Telemetry] ALT: 34924ft | SPD: 513kts | HDG: 360° | PITCH: 45.0°
+[18:32:13] [Low] [Telemetry] ALT: 35359ft | SPD: 514kts | HDG: 360° | PITCH: 45.0°
+[18:32:14] [Low] [Telemetry] ALT: 35794ft | SPD: 514kts | HDG: 360° | PITCH: 45.0°
+[18:32:15] [Low] [Telemetry] ALT: 36230ft | SPD: 514kts | HDG: 360° | PITCH: 45.0°
+[18:32:16] [Low] [Telemetry] ALT: 36665ft | SPD: 514kts | HDG: 360° | PITCH: 45.0°
+[18:32:17] [Low] [Telemetry] ALT: 37101ft | SPD: 514kts | HDG: 360° | PITCH: 45.0°
+[18:32:18] [Low] [Telemetry] ALT: 37537ft | SPD: 515kts | HDG: 360° | PITCH: 45.0°
+[18:32:19] [Low] [Telemetry] ALT: 37973ft | SPD: 515kts | HDG: 360° | PITCH: 45.0°
+[18:32:20] [Low] [Telemetry] ALT: 38409ft | SPD: 515kts | HDG: 360° | PITCH: 45.0°
+[18:32:21] [Low] [Telemetry] ALT: 38845ft | SPD: 515kts | HDG: 360° | PITCH: 45.0°
+[18:32:22] [Low] [Telemetry] ALT: 39279ft | SPD: 509kts | HDG: 360° | PITCH: 45.0°
+[18:32:23] [Low] [Telemetry] ALT: 39708ft | SPD: 501kts | HDG: 360° | PITCH: 45.0°
+[18:32:24] [Low] [Telemetry] ALT: 40131ft | SPD: 497kts | HDG: 360° | PITCH: 45.0°
+[18:32:25] [Low] [Telemetry] ALT: 40555ft | SPD: 500kts | HDG: 360° | PITCH: 45.0°
+[18:32:26] [Low] [Telemetry] ALT: 40981ft | SPD: 503kts | HDG: 360° | PITCH: 45.0°
+[18:32:27] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:27] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:27] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:27] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:27] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:27] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:27] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:27] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:27] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:27] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:27] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:27] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:27] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:27] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:27] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:27] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:27] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:27] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:27] [Low] [Telemetry] ALT: 41000ft | SPD: 505kts | HDG: 360° | PITCH: 45.0°
+[18:32:28] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:28] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:28] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:28] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:28] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:28] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:28] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:28] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:28] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:28] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:28] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:28] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:28] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:28] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:28] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:28] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:28] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:28] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:28] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:28] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:28] [Low] [Telemetry] ALT: 41000ft | SPD: 507kts | HDG: 360° | PITCH: 45.0°
+[18:32:29] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:29] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:29] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:29] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:29] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:29] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:29] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:29] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:29] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:29] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:29] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:29] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:29] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:29] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:29] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:29] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:29] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:29] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:29] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:29] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:29] [Low] [Telemetry] ALT: 41000ft | SPD: 508kts | HDG: 360° | PITCH: 45.0°
+[18:32:30] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:30] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:30] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:30] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:30] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:30] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:30] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:30] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:30] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:30] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:30] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:30] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:30] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:30] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:30] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:30] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:30] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:30] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:30] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:30] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:30] [Low] [Telemetry] ALT: 41000ft | SPD: 510kts | HDG: 360° | PITCH: 45.0°
+[18:32:31] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:31] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:31] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:31] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:31] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:31] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:31] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:31] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:31] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:31] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:31] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:31] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:31] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:31] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:31] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:31] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:31] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:31] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:31] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:31] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:31] [Low] [Telemetry] ALT: 41000ft | SPD: 508kts | HDG: 360° | PITCH: 45.0°
+[18:32:32] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:32] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:32] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:32] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:32] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:32] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:32] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:32] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:32] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:32] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:32] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:32] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:32] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:32] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:32] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:32] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:32] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:32] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:32] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:32] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:32] [Low] [Telemetry] ALT: 41000ft | SPD: 493kts | HDG: 360° | PITCH: 45.0°
+[18:32:33] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:33] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:33] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:33] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:33] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:33] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:33] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:33] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:33] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:33] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:33] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:33] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:33] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:33] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:33] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:33] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:33] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:33] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:33] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:33] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:33] [Low] [Telemetry] ALT: 41000ft | SPD: 496kts | HDG: 360° | PITCH: 45.0°
+[18:32:34] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:34] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:34] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:34] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:34] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:34] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:34] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:34] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:34] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:34] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:34] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:34] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:34] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:34] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:34] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:34] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:34] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:34] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:35] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:35] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:35] [Low] [Telemetry] ALT: 41000ft | SPD: 500kts | HDG: 360° | PITCH: 45.0°
+[18:32:35] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:35] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:35] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:35] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:35] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:35] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:35] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:35] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:35] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:35] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:35] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:35] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:35] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:35] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:35] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:35] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:35] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:35] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:36] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:36] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:36] [Low] [Telemetry] ALT: 41000ft | SPD: 502kts | HDG: 360° | PITCH: 31.0°
+[18:32:36] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:36] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:36] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:36] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:36] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:36] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:36] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:36] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:36] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:36] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:36] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:36] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:36] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:36] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:36] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:36] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:36] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:36] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:37] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:37] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:37] [Low] [Telemetry] ALT: 41000ft | SPD: 505kts | HDG: 360° | PITCH: 21.0°
+[18:32:37] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:37] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:37] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:37] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:37] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:37] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:37] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:37] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:37] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:37] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:37] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:37] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:37] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:37] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:37] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:37] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:37] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:37] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:38] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:38] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:38] [Low] [Telemetry] ALT: 41000ft | SPD: 507kts | HDG: 360° | PITCH: 11.0°
+[18:32:38] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:38] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:38] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:38] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:38] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:38] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:38] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:38] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:38] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:38] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:38] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:38] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:38] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:38] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:38] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:38] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:38] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:38] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:39] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:39] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:39] [Low] [Telemetry] ALT: 41000ft | SPD: 508kts | HDG: 360° | PITCH: 5.0°
+[18:32:39] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:39] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:39] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:39] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:39] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:39] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:39] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:40] [Low] [Telemetry] ALT: 41000ft | SPD: 509kts | HDG: 360° | PITCH: 1.0°
+[18:32:40] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:40] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:40] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:41] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:41] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:41] [Low] [Telemetry] ALT: 41000ft | SPD: 510kts | HDG: 360° | PITCH: 3.0°
+[18:32:41] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:41] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:41] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:41] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:41] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:41] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:41] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:42] [Low] [Telemetry] ALT: 41000ft | SPD: 511kts | HDG: 360° | PITCH: 1.0°
+[18:32:43] [Low] [Telemetry] ALT: 41000ft | SPD: 512kts | HDG: 360° | PITCH: 1.0°
+[18:32:44] [Low] [Telemetry] ALT: 41000ft | SPD: 512kts | HDG: 360° | PITCH: 1.0°
+[18:32:44] [Info] [Aircraft] State transitioned from [CRUISE] to [DESCENT]
+[18:32:45] [Low] [Telemetry] ALT: 40965ft | SPD: 450kts | HDG: 360° | PITCH: -1.0°
+[18:32:45] [Info] [Aircraft] State transitioned from [DESCENT] to [CRUISE]
+[18:32:46] [Low] [Telemetry] ALT: 40969ft | SPD: 404kts | HDG: 360° | PITCH: 1.0°
+[18:32:47] [Info] [Aircraft] State transitioned from [CRUISE] to [DESCENT]
+[18:32:47] [Low] [Telemetry] ALT: 40970ft | SPD: 366kts | HDG: 360° | PITCH: -1.0°
+[18:32:48] [Info] [Aircraft] State transitioned from [DESCENT] to [CRUISE]
+[18:32:48] [Low] [Telemetry] ALT: 40939ft | SPD: 324kts | HDG: 360° | PITCH: 1.0°
+[18:32:48] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:49] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:49] [Low] [Telemetry] ALT: 40975ft | SPD: 293kts | HDG: 360° | PITCH: 1.0°
+[18:32:49] [Info] [Aircraft] State transitioned from [CRUISE] to [DESCENT]
+[18:32:49] [Info] [Aircraft] State transitioned from [DESCENT] to [CRUISE]
+[18:32:49] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:50] [Info] [Anomalies] WEATHER UPDATE: CLEAR SKIES
+[18:32:50] [Low] [Telemetry] ALT: 40986ft | SPD: 267kts | HDG: 360° | PITCH: 3.0°
+[18:32:50] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:50] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:50] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:51] [Low] [Telemetry] ALT: 41000ft | SPD: 246kts | HDG: 360° | PITCH: 1.0°
+[18:32:51] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:51] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:51] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:51] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:51] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:51] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:51] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:51] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:51] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:52] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:52] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:52] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:52] [Low] [Telemetry] ALT: 41000ft | SPD: 230kts | HDG: 360° | PITCH: 1.0°
+[18:32:52] [Info] [Aircraft] State transitioned from [CRUISE] to [DESCENT]
+[18:32:52] [Info] [Aircraft] State transitioned from [DESCENT] to [CRUISE]
+[18:32:53] [Low] [Telemetry] ALT: 40991ft | SPD: 215kts | HDG: 360° | PITCH: 1.0°
+[18:32:53] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:53] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:53] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:54] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:54] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:54] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:54] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[18:32:54] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[18:32:54] [Low] [Telemetry] ALT: 41000ft | SPD: 204kts | HDG: 360° | PITCH: 3.0°
+[18:32:54] [Info] [Aircraft] State transitioned from [CRUISE] to [DESCENT]
+[18:32:55] [Low] [Telemetry] ALT: 40972ft | SPD: 200kts | HDG: 360° | PITCH: -9.0°
+[18:32:56] [Low] [Telemetry] ALT: 40879ft | SPD: 238kts | HDG: 360° | PITCH: -23.0°
+[18:32:57] [Low] [Telemetry] ALT: 40716ft | SPD: 285kts | HDG: 360° | PITCH: -35.0°
+[18:32:58] [Low] [Telemetry] ALT: 40471ft | SPD: 324kts | HDG: 360° | PITCH: -45.0°
+[18:32:59] [Low] [Telemetry] ALT: 40185ft | SPD: 355kts | HDG: 360° | PITCH: -45.0°
+[18:33:00] [Low] [Telemetry] ALT: 39878ft | SPD: 381kts | HDG: 360° | PITCH: -45.0°
+[18:33:01] [Low] [Telemetry] ALT: 39554ft | SPD: 402kts | HDG: 360° | PITCH: -45.0°
+[18:33:02] [Low] [Telemetry] ALT: 39215ft | SPD: 419kts | HDG: 360° | PITCH: -45.0°
+[18:33:03] [Low] [Telemetry] ALT: 38865ft | SPD: 433kts | HDG: 360° | PITCH: -45.0°
+[18:33:04] [Low] [Telemetry] ALT: 38506ft | SPD: 444kts | HDG: 360° | PITCH: -45.0°
+[18:33:05] [Low] [Telemetry] ALT: 38138ft | SPD: 454kts | HDG: 360° | PITCH: -45.0°
+[18:33:06] [Low] [Telemetry] ALT: 37765ft | SPD: 461kts | HDG: 360° | PITCH: -45.0°
+[18:33:07] [Low] [Telemetry] ALT: 37386ft | SPD: 468kts | HDG: 360° | PITCH: -45.0°
+[18:33:08] [Low] [Telemetry] ALT: 37004ft | SPD: 473kts | HDG: 360° | PITCH: -45.0°
+[18:33:09] [Low] [Telemetry] ALT: 36617ft | SPD: 477kts | HDG: 360° | PITCH: -45.0°
+[18:33:10] [Low] [Telemetry] ALT: 36228ft | SPD: 480kts | HDG: 360° | PITCH: -45.0°
+[18:33:11] [Low] [Telemetry] ALT: 35837ft | SPD: 483kts | HDG: 360° | PITCH: -45.0°
+[18:33:12] [Low] [Telemetry] ALT: 35444ft | SPD: 485kts | HDG: 360° | PITCH: -45.0°
+[18:33:13] [Low] [Telemetry] ALT: 35049ft | SPD: 487kts | HDG: 360° | PITCH: -45.0°
+[18:33:15] [Low] [Telemetry] ALT: 34653ft | SPD: 489kts | HDG: 360° | PITCH: -45.0°
+[18:33:16] [Low] [Telemetry] ALT: 34256ft | SPD: 490kts | HDG: 360° | PITCH: -45.0°
+[18:33:17] [Low] [Telemetry] ALT: 33858ft | SPD: 491kts | HDG: 360° | PITCH: -45.0°
+[18:33:18] [Low] [Telemetry] ALT: 33460ft | SPD: 492kts | HDG: 360° | PITCH: -45.0°
+[18:33:19] [Low] [Telemetry] ALT: 33061ft | SPD: 492kts | HDG: 360° | PITCH: -45.0°
+[18:33:20] [Low] [Telemetry] ALT: 32661ft | SPD: 493kts | HDG: 360° | PITCH: -45.0°
+[18:33:21] [Low] [Telemetry] ALT: 32261ft | SPD: 493kts | HDG: 360° | PITCH: -45.0°
+[18:33:22] [Low] [Telemetry] ALT: 31861ft | SPD: 494kts | HDG: 360° | PITCH: -45.0°
+[18:33:23] [Low] [Telemetry] ALT: 31461ft | SPD: 494kts | HDG: 360° | PITCH: -45.0°
+[18:33:24] [Low] [Telemetry] ALT: 31060ft | SPD: 494kts | HDG: 360° | PITCH: -45.0°
+[18:33:25] [Low] [Telemetry] ALT: 30659ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:33:26] [Low] [Telemetry] ALT: 30258ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:33:27] [Low] [Telemetry] ALT: 29857ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:33:28] [Low] [Telemetry] ALT: 29456ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:33:29] [Low] [Telemetry] ALT: 29055ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:33:30] [Low] [Telemetry] ALT: 28654ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:33:31] [Low] [Telemetry] ALT: 28252ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:33:32] [Low] [Telemetry] ALT: 27851ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:33:33] [Low] [Telemetry] ALT: 27449ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:33:34] [Low] [Telemetry] ALT: 27048ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:33:35] [Low] [Telemetry] ALT: 26647ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:33:35] [Critical] [CascadeHandler] Violent shaking damaged external sensors!
+[18:33:35] [Low] [Anomalies] !! WARNING: LOW TURBULENCE -- sensor noise active !!
+[18:33:36] [Low] [Telemetry] ALT: 26275ft | SPD: 494kts | HDG: 360° | PITCH: -45.1°
+[18:33:37] [Low] [Telemetry] ALT: 25845ft | SPD: 495kts | HDG: 360° | PITCH: -45.1°
+[18:33:38] [Low] [Telemetry] ALT: 25484ft | SPD: 490kts | HDG: 360° | PITCH: -45.6°
+[18:33:39] [Low] [Telemetry] ALT: 25067ft | SPD: 488kts | HDG: 360° | PITCH: -45.8°
+[18:33:40] [Low] [Telemetry] ALT: 24679ft | SPD: 490kts | HDG: 360° | PITCH: -46.5°
+[18:33:41] [Low] [Telemetry] ALT: 24275ft | SPD: 494kts | HDG: 360° | PITCH: -46.2°
+[18:33:42] [Low] [Telemetry] ALT: 23789ft | SPD: 488kts | HDG: 360° | PITCH: -46.4°
+[18:33:43] [Low] [Telemetry] ALT: 23402ft | SPD: 490kts | HDG: 360° | PITCH: -46.1°
+[18:33:44] [Low] [Telemetry] ALT: 22990ft | SPD: 490kts | HDG: 360° | PITCH: -46.2°
+[18:33:45] [Low] [Telemetry] ALT: 22600ft | SPD: 494kts | HDG: 360° | PITCH: -45.9°
+[18:33:46] [Low] [Telemetry] ALT: 22213ft | SPD: 496kts | HDG: 360° | PITCH: -46.2°
+[18:33:47] [Low] [Telemetry] ALT: 21773ft | SPD: 499kts | HDG: 360° | PITCH: -46.1°
+[18:33:48] [Low] [Telemetry] ALT: 21373ft | SPD: 499kts | HDG: 360° | PITCH: -46.0°
+[18:33:49] [Info] [Anomalies] REPAIR COMPLETE: TURBULENCE - Severe atmospheric turbulence — sensor readings may be unreliable.
+[18:33:49] [Low] [Telemetry] ALT: 20937ft | SPD: 501kts | HDG: 360° | PITCH: -45.9°
+[18:33:50] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:33:50] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:33:50] [Low] [Telemetry] ALT: 20524ft | SPD: 500kts | HDG: 360° | PITCH: -45.9°
+[18:33:50] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:33:50] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:33:51] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:33:51] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:33:51] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:33:51] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:33:51] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:33:51] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:33:51] [Low] [Telemetry] ALT: 20112ft | SPD: 499kts | HDG: 360° | PITCH: -45.9°
+[18:33:51] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:33:51] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:33:51] [Info] [Anomalies] NO ACTIVE REPAIRABLE ANOMALY - standby checks completed
+[18:33:51] [Info] [Anomalies] MANUAL RECOVERY ACTIONS: leak sealed, gear extension commanded, backup battery selected, fire bottles checked
+[18:33:52] [Low] [Telemetry] ALT: 19700ft | SPD: 499kts | HDG: 360° | PITCH: -45.9°
+[18:33:53] [Low] [Telemetry] ALT: 19291ft | SPD: 486kts | HDG: 360° | PITCH: -45.9°
+[18:33:54] [Low] [Telemetry] ALT: 18905ft | SPD: 469kts | HDG: 360° | PITCH: -43.0°
+[18:33:55] [Low] [Telemetry] ALT: 18596ft | SPD: 474kts | HDG: 360° | PITCH: -29.0°
+[18:33:56] [Low] [Telemetry] ALT: 18390ft | SPD: 478kts | HDG: 360° | PITCH: -17.0°
+[18:33:57] [Low] [Telemetry] ALT: 18293ft | SPD: 481kts | HDG: 360° | PITCH: -3.0°
+[18:33:58] [Info] [Aircraft] State transitioned from [DESCENT] to [CRUISE]
+[18:33:58] [Low] [Telemetry] ALT: 18268ft | SPD: 485kts | HDG: 360° | PITCH: 1.0°
+[18:33:59] [Info] [Aircraft] State transitioned from [CRUISE] to [DESCENT]
+[18:33:59] [Low] [Telemetry] ALT: 18241ft | SPD: 448kts | HDG: 360° | PITCH: -7.0°
+[18:34:00] [Info] [Anomalies] WEATHER UPDATE: CLEAR SKIES
+[18:34:00] [Low] [Telemetry] ALT: 18125ft | SPD: 362kts | HDG: 360° | PITCH: -19.0°
+[18:34:01] [Low] [Telemetry] ALT: 17978ft | SPD: 304kts | HDG: 360° | PITCH: -27.0°
+[18:34:02] [Low] [Telemetry] ALT: 17776ft | SPD: 310kts | HDG: 360° | PITCH: -39.0°
+[18:34:03] [Low] [Telemetry] ALT: 17503ft | SPD: 344kts | HDG: 360° | PITCH: -45.0°
+[18:34:04] [Low] [Telemetry] ALT: 17203ft | SPD: 372kts | HDG: 360° | PITCH: -45.0°
+[18:34:05] [Low] [Telemetry] ALT: 16885ft | SPD: 394kts | HDG: 360° | PITCH: -45.0°
+[18:34:06] [Low] [Telemetry] ALT: 16551ft | SPD: 413kts | HDG: 360° | PITCH: -45.0°
+[18:34:07] [Low] [Telemetry] ALT: 16205ft | SPD: 428kts | HDG: 360° | PITCH: -45.0°
+[18:34:08] [Low] [Telemetry] ALT: 15849ft | SPD: 440kts | HDG: 360° | PITCH: -45.0°
+[18:34:09] [Low] [Telemetry] ALT: 15485ft | SPD: 450kts | HDG: 360° | PITCH: -45.0°
+[18:34:10] [Low] [Telemetry] ALT: 15113ft | SPD: 459kts | HDG: 360° | PITCH: -45.0°
+[18:34:11] [Low] [Telemetry] ALT: 14737ft | SPD: 465kts | HDG: 360° | PITCH: -45.0°
+[18:34:12] [Low] [Telemetry] ALT: 14355ft | SPD: 471kts | HDG: 360° | PITCH: -45.0°
+[18:34:14] [Low] [Telemetry] ALT: 13970ft | SPD: 475kts | HDG: 360° | PITCH: -45.0°
+[18:34:15] [Low] [Telemetry] ALT: 13582ft | SPD: 479kts | HDG: 360° | PITCH: -45.0°
+[18:34:16] [Low] [Telemetry] ALT: 13192ft | SPD: 482kts | HDG: 360° | PITCH: -45.0°
+[18:34:17] [Low] [Telemetry] ALT: 12799ft | SPD: 484kts | HDG: 360° | PITCH: -45.0°
+[18:34:18] [Low] [Telemetry] ALT: 12405ft | SPD: 486kts | HDG: 360° | PITCH: -45.0°
+[18:34:19] [Low] [Telemetry] ALT: 12009ft | SPD: 488kts | HDG: 360° | PITCH: -45.0°
+[18:34:20] [Low] [Telemetry] ALT: 11613ft | SPD: 489kts | HDG: 360° | PITCH: -45.0°
+[18:34:21] [Low] [Telemetry] ALT: 11215ft | SPD: 491kts | HDG: 360° | PITCH: -45.0°
+[18:34:22] [Low] [Telemetry] ALT: 10817ft | SPD: 491kts | HDG: 360° | PITCH: -45.0°
+[18:34:23] [Low] [Telemetry] ALT: 10418ft | SPD: 492kts | HDG: 360° | PITCH: -45.0°
+[18:34:24] [Low] [Telemetry] ALT: 10019ft | SPD: 493kts | HDG: 360° | PITCH: -45.0°
+[18:34:25] [Low] [Telemetry] ALT: 9619ft | SPD: 493kts | HDG: 360° | PITCH: -45.0°
+[18:34:26] [Low] [Telemetry] ALT: 9219ft | SPD: 494kts | HDG: 360° | PITCH: -45.0°
+[18:34:27] [Low] [Telemetry] ALT: 8819ft | SPD: 494kts | HDG: 360° | PITCH: -45.0°
+[18:34:28] [Low] [Telemetry] ALT: 8418ft | SPD: 494kts | HDG: 360° | PITCH: -45.0°
+[18:34:29] [Low] [Telemetry] ALT: 8017ft | SPD: 494kts | HDG: 360° | PITCH: -45.0°
+[18:34:30] [Low] [Telemetry] ALT: 7616ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:34:31] [Low] [Telemetry] ALT: 7215ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:34:32] [Low] [Telemetry] ALT: 6814ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:34:33] [Low] [Telemetry] ALT: 6413ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:34:34] [Low] [Telemetry] ALT: 6012ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:34:35] [Low] [Telemetry] ALT: 5610ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:34:36] [Low] [Telemetry] ALT: 5209ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:34:37] [Low] [Telemetry] ALT: 4808ft | SPD: 495kts | HDG: 360° | PITCH: -45.0°
+[18:34:38] [Low] [Telemetry] ALT: 4408ft | SPD: 489kts | HDG: 360° | PITCH: -45.0°
+[18:34:39] [Low] [Telemetry] ALT: 4055ft | SPD: 479kts | HDG: 360° | PITCH: -35.0°
+[18:34:40] [Low] [Telemetry] ALT: 3791ft | SPD: 454kts | HDG: 360° | PITCH: -29.0°
+[18:34:41] [Low] [Telemetry] ALT: 3547ft | SPD: 433kts | HDG: 360° | PITCH: -29.0°
+[18:34:42] [Low] [Telemetry] ALT: 3322ft | SPD: 414kts | HDG: 360° | PITCH: -27.0°
+[18:34:43] [Low] [Telemetry] ALT: 3112ft | SPD: 391kts | HDG: 360° | PITCH: -27.0°
+[18:34:44] [Low] [Telemetry] ALT: 2910ft | SPD: 373kts | HDG: 360° | PITCH: -27.0°
+[18:34:45] [Low] [Telemetry] ALT: 2717ft | SPD: 357kts | HDG: 360° | PITCH: -27.0°
+[18:34:46] [Low] [Telemetry] ALT: 2538ft | SPD: 338kts | HDG: 360° | PITCH: -25.0°
+[18:34:47] [Low] [Telemetry] ALT: 2372ft | SPD: 320kts | HDG: 360° | PITCH: -25.0°
+[18:34:48] [Low] [Telemetry] ALT: 2220ft | SPD: 305kts | HDG: 360° | PITCH: -21.0°
+[18:34:49] [Low] [Telemetry] ALT: 2086ft | SPD: 293kts | HDG: 360° | PITCH: -21.0°
+[18:34:50] [Low] [Telemetry] ALT: 1955ft | SPD: 283kts | HDG: 360° | PITCH: -21.0°
+[18:34:51] [Low] [Telemetry] ALT: 1828ft | SPD: 274kts | HDG: 360° | PITCH: -21.0°
+[18:34:52] [Low] [Telemetry] ALT: 1703ft | SPD: 268kts | HDG: 360° | PITCH: -21.0°
+[18:34:53] [Low] [Telemetry] ALT: 1581ft | SPD: 262kts | HDG: 360° | PITCH: -21.0°
+[18:34:54] [Low] [Telemetry] ALT: 1460ft | SPD: 258kts | HDG: 360° | PITCH: -21.0°
+[18:34:55] [Low] [Telemetry] ALT: 1340ft | SPD: 254kts | HDG: 360° | PITCH: -21.0°
+[18:34:56] [Low] [Telemetry] ALT: 1212ft | SPD: 251kts | HDG: 360° | PITCH: -27.0°
+[18:34:56] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[18:34:57] [Low] [Telemetry] ALT: 1072ft | SPD: 227kts | HDG: 360° | PITCH: -35.0°
+[18:34:58] [Low] [Telemetry] ALT: 940ft | SPD: 204kts | HDG: 360° | PITCH: -33.0°
+[18:34:59] [Low] [Telemetry] ALT: 847ft | SPD: 186kts | HDG: 360° | PITCH: -21.0°
+[18:35:00] [Low] [Telemetry] ALT: 790ft | SPD: 171kts | HDG: 360° | PITCH: -15.0°
+[18:35:01] [Low] [Telemetry] ALT: 740ft | SPD: 159kts | HDG: 360° | PITCH: -13.0°
+[18:35:02] [Low] [Telemetry] ALT: 699ft | SPD: 149kts | HDG: 360° | PITCH: -13.0°
+[18:35:03] [Low] [Telemetry] ALT: 658ft | SPD: 150kts | HDG: 360° | PITCH: -13.0°
+[18:35:04] [Low] [Telemetry] ALT: 619ft | SPD: 161kts | HDG: 360° | PITCH: -11.0°
+[18:35:05] [Low] [Telemetry] ALT: 581ft | SPD: 162kts | HDG: 360° | PITCH: -11.0°
+[18:35:06] [Low] [Telemetry] ALT: 543ft | SPD: 161kts | HDG: 360° | PITCH: -11.0°
+[18:35:07] [Low] [Telemetry] ALT: 504ft | SPD: 160kts | HDG: 360° | PITCH: -11.0°
+[18:35:08] [High] [Anomalies] AUTO-LAND UNAVAILABLE - autopilot offline
+[18:35:09] [Low] [Telemetry] ALT: 467ft | SPD: 159kts | HDG: 360° | PITCH: -11.0°
+[18:35:10] [Low] [Telemetry] ALT: 429ft | SPD: 159kts | HDG: 360° | PITCH: -11.0°
+[18:35:10] [Critical] [CascadeHandler] Bird strike ingested into Engine 1!
+[18:35:10] [Critical] [CascadeHandler] Engine fire spreading and damaging the wing structure!
+[18:35:10] [Critical] [Wings] Left wing structural integrity decreasing due to fire!
+[18:35:10] [Critical] [Engines] Catastrophic Fire detected in Engine 1!
+[18:35:10] [High] [Anomalies] !! ALERT: ENGINE 1 BIRD STRIKE -- check RPM sensor !!
+[18:35:11] [Low] [Telemetry] ALT: 391ft | SPD: 160kts | HDG: 6° | PITCH: -11.0°
+[18:35:11] [Info] [Anomalies] WEATHER UPDATE: CROSSWIND
+[18:35:12] [Low] [Telemetry] ALT: 354ft | SPD: 151kts | HDG: 16° | PITCH: -11.0°
+[18:35:13] [Low] [Telemetry] ALT: 319ft | SPD: 152kts | HDG: 27° | PITCH: -9.0°
+[18:35:14] [Low] [Telemetry] ALT: 287ft | SPD: 154kts | HDG: 38° | PITCH: -9.0°
+[18:35:15] [Low] [Telemetry] ALT: 255ft | SPD: 156kts | HDG: 48° | PITCH: -9.0°
+[18:35:16] [Low] [Telemetry] ALT: 224ft | SPD: 151kts | HDG: 59° | PITCH: -9.0°
+[18:35:17] [Low] [Telemetry] ALT: 193ft | SPD: 145kts | HDG: 69° | PITCH: -9.0°
+[18:35:18] [Low] [Telemetry] ALT: 166ft | SPD: 140kts | HDG: 80° | PITCH: -7.0°
+[18:35:19] [Low] [Telemetry] ALT: 141ft | SPD: 133kts | HDG: 91° | PITCH: -7.0°
+[18:35:20] [Low] [Telemetry] ALT: 110ft | SPD: 122kts | HDG: 101° | PITCH: -10.0°
+[18:35:21] [Low] [Telemetry] ALT: 76ft | SPD: 124kts | HDG: 112° | PITCH: -10.0°
+[18:35:22] [Low] [Telemetry] ALT: 42ft | SPD: 128kts | HDG: 123° | PITCH: -10.0°
+[18:35:23] [Low] [Telemetry] ALT: 10ft | SPD: 131kts | HDG: 133° | PITCH: -10.0°
+[18:35:23] [Info] [Aircraft] State transitioned from [LANDING] to [GROUND]
+[18:35:23] [Info] [Landing] SAFE TOUCHDOWN (GEAR DOWN) - 132 kt, VS -793 ft/min, pitch -4.0 deg.

@@ -1,0 +1,15 @@
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/obj/Debug/net10.0/AeroSimulator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/obj/Debug/net10.0/AeroSimulator.AssemblyInfoInputs.cache
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/obj/Debug/net10.0/AeroSimulator.AssemblyInfo.cs
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/obj/Debug/net10.0/AeroSimulator.csproj.CoreCompileInputs.cache
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/obj/Debug/net10.0/AeroSimulator.sourcelink.json
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/bin/Debug/net10.0/AeroSimulator
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/bin/Debug/net10.0/AeroSimulator.deps.json
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/bin/Debug/net10.0/AeroSimulator.runtimeconfig.json
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/bin/Debug/net10.0/AeroSimulator.dll
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/bin/Debug/net10.0/AeroSimulator.pdb
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/obj/Debug/net10.0/AeroSimulator.dll
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/obj/Debug/net10.0/refint/AeroSimulator.dll
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/obj/Debug/net10.0/AeroSimulator.pdb
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/obj/Debug/net10.0/AeroSimulator.genruntimeconfig.cache
+/Users/tomekorman/Documents/Projects/AeroSimulator/AeroSimulator/AeroSimulator/obj/Debug/net10.0/ref/AeroSimulator.dll

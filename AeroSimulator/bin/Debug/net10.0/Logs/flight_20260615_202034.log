@@ -1,0 +1,827 @@
+[20:20:34] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[20:20:35] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[20:20:36] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[20:20:38] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[20:20:39] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[20:20:40] [Low] [Telemetry] ALT: 0ft | SPD: 1kts | HDG: 360° | PITCH: 0.0°
+[20:20:41] [Low] [Telemetry] ALT: 0ft | SPD: 15kts | HDG: 360° | PITCH: 0.0°
+[20:20:42] [Low] [Telemetry] ALT: 0ft | SPD: 41kts | HDG: 360° | PITCH: 0.0°
+[20:20:43] [Low] [Telemetry] ALT: 0ft | SPD: 64kts | HDG: 360° | PITCH: 0.0°
+[20:20:44] [Low] [Telemetry] ALT: 0ft | SPD: 82kts | HDG: 360° | PITCH: 0.0°
+[20:20:45] [Low] [Telemetry] ALT: 0ft | SPD: 97kts | HDG: 360° | PITCH: 0.0°
+[20:20:46] [Low] [Telemetry] ALT: 0ft | SPD: 109kts | HDG: 360° | PITCH: -2.0°
+[20:20:46] [Critical] [Anomalies] !! MAYDAY: DECOMPRESSION -- DESCEND IMMEDIATELY TO 10 000 FT !!
+[20:20:47] [Low] [Telemetry] ALT: 0ft | SPD: 119kts | HDG: 360° | PITCH: -4.0°
+[20:20:48] [Low] [Telemetry] ALT: 4ft | SPD: 127kts | HDG: 360° | PITCH: 4.0°
+[20:20:49] [Low] [Telemetry] ALT: 26ft | SPD: 133kts | HDG: 360° | PITCH: 14.0°
+[20:20:50] [Low] [Telemetry] ALT: 72ft | SPD: 139kts | HDG: 360° | PITCH: 26.0°
+[20:20:51] [Low] [Telemetry] ALT: 146ft | SPD: 143kts | HDG: 360° | PITCH: 36.0°
+[20:20:52] [Low] [Telemetry] ALT: 247ft | SPD: 147kts | HDG: 360° | PITCH: 45.0°
+[20:20:52] [Critical] [CascadeHandler] Bird strike ingested into Engine 1!
+[20:20:52] [Critical] [Engines] Catastrophic Fire detected in Engine 1!
+[20:20:52] [High] [Anomalies] !! ALERT: ENGINE 1 BIRD STRIKE -- check RPM sensor !!
+[20:20:53] [Low] [Telemetry] ALT: 356ft | SPD: 142kts | HDG: 360° | PITCH: 45.0°
+[20:20:54] [Low] [Telemetry] ALT: 460ft | SPD: 136kts | HDG: 360° | PITCH: 45.0°
+[20:20:55] [Low] [Telemetry] ALT: 560ft | SPD: 131kts | HDG: 360° | PITCH: 45.0°
+[20:20:56] [Low] [Telemetry] ALT: 657ft | SPD: 126kts | HDG: 360° | PITCH: 45.0°
+[20:20:57] [Low] [Telemetry] ALT: 749ft | SPD: 121kts | HDG: 360° | PITCH: 45.0°
+[20:20:58] [Low] [Telemetry] ALT: 838ft | SPD: 117kts | HDG: 360° | PITCH: 45.0°
+[20:20:59] [Low] [Telemetry] ALT: 925ft | SPD: 114kts | HDG: 360° | PITCH: 45.0°
+[20:21:00] [Low] [Telemetry] ALT: 1009ft | SPD: 111kts | HDG: 360° | PITCH: 45.0°
+[20:21:01] [Low] [Telemetry] ALT: 1091ft | SPD: 109kts | HDG: 360° | PITCH: 45.0°
+[20:21:02] [Low] [Telemetry] ALT: 1172ft | SPD: 107kts | HDG: 360° | PITCH: 45.0°
+[20:21:03] [Low] [Telemetry] ALT: 1252ft | SPD: 106kts | HDG: 360° | PITCH: 45.0°
+[20:21:04] [Low] [Telemetry] ALT: 1331ft | SPD: 104kts | HDG: 360° | PITCH: 45.0°
+[20:21:05] [Low] [Telemetry] ALT: 1409ft | SPD: 104kts | HDG: 360° | PITCH: 45.0°
+[20:21:06] [Low] [Telemetry] ALT: 1486ft | SPD: 103kts | HDG: 360° | PITCH: 45.0°
+[20:21:07] [Low] [Telemetry] ALT: 1563ft | SPD: 102kts | HDG: 360° | PITCH: 45.0°
+[20:21:08] [Low] [Telemetry] ALT: 1639ft | SPD: 102kts | HDG: 360° | PITCH: 45.0°
+[20:21:09] [Low] [Telemetry] ALT: 1715ft | SPD: 101kts | HDG: 360° | PITCH: 45.0°
+[20:21:10] [Low] [Telemetry] ALT: 1791ft | SPD: 101kts | HDG: 360° | PITCH: 45.0°
+[20:21:11] [Low] [Telemetry] ALT: 1866ft | SPD: 100kts | HDG: 360° | PITCH: 45.0°
+[20:21:12] [Low] [Telemetry] ALT: 1941ft | SPD: 100kts | HDG: 360° | PITCH: 45.0°
+[20:21:13] [Low] [Telemetry] ALT: 2016ft | SPD: 100kts | HDG: 360° | PITCH: 45.0°
+[20:21:14] [Low] [Telemetry] ALT: 2091ft | SPD: 100kts | HDG: 360° | PITCH: 45.0°
+[20:21:15] [Low] [Telemetry] ALT: 2166ft | SPD: 100kts | HDG: 360° | PITCH: 45.0°
+[20:21:16] [Low] [Telemetry] ALT: 2241ft | SPD: 100kts | HDG: 360° | PITCH: 45.0°
+[20:21:17] [Low] [Telemetry] ALT: 2316ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:18] [Low] [Telemetry] ALT: 2390ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:19] [Low] [Telemetry] ALT: 2465ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:20] [Low] [Telemetry] ALT: 2539ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:21] [Low] [Telemetry] ALT: 2614ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:22] [Low] [Telemetry] ALT: 2688ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:23] [Low] [Telemetry] ALT: 2762ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:24] [Low] [Telemetry] ALT: 2837ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:25] [Low] [Telemetry] ALT: 2911ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:26] [Low] [Telemetry] ALT: 2986ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:27] [Low] [Telemetry] ALT: 3060ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:28] [Low] [Telemetry] ALT: 3134ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:29] [Low] [Telemetry] ALT: 3209ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:30] [Low] [Telemetry] ALT: 3283ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:31] [Low] [Telemetry] ALT: 3357ft | SPD: 96kts | HDG: 360° | PITCH: 45.0°
+[20:21:32] [Low] [Telemetry] ALT: 3429ft | SPD: 96kts | HDG: 360° | PITCH: 45.0°
+[20:21:33] [Low] [Telemetry] ALT: 3501ft | SPD: 97kts | HDG: 360° | PITCH: 45.0°
+[20:21:34] [High] [Anomalies] !! WARNING: ELECTRICAL FAILURE -- autopilot offline, sensors degraded !!
+[20:21:34] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:34] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:34] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:34] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:34] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:34] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:34] [Low] [Telemetry] ALT: 3573ft | SPD: 97kts | HDG: 360° | PITCH: 45.0°
+[20:21:34] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:34] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:35] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:35] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:35] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:35] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:35] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:35] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:35] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:35] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:35] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:35] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:35] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:35] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:35] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:35] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:35] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:35] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:35] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:35] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:35] [Low] [Telemetry] ALT: 3646ft | SPD: 97kts | HDG: 360° | PITCH: 45.0°
+[20:21:35] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:35] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:36] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:36] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:36] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:36] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:36] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:36] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:36] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:36] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:36] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:36] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:36] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:36] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:36] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:36] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:36] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:36] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:36] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:36] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:36] [Low] [Telemetry] ALT: 3719ft | SPD: 98kts | HDG: 360° | PITCH: 45.0°
+[20:21:36] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:36] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:37] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:37] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:37] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:37] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:37] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:37] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:37] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:37] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:37] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:37] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:37] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:37] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:37] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:37] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:37] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:37] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:37] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:37] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:37] [Low] [Telemetry] ALT: 3793ft | SPD: 98kts | HDG: 360° | PITCH: 45.0°
+[20:21:38] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:38] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:38] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:38] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:38] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:38] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:38] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:38] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:38] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:38] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:38] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:38] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:38] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:38] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:38] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:38] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:38] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:38] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:38] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:38] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:38] [Low] [Telemetry] ALT: 3866ft | SPD: 98kts | HDG: 360° | PITCH: 45.0°
+[20:21:39] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:39] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:39] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:39] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:39] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:39] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:39] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:39] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:39] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:39] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:39] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:39] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:39] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:39] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:39] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:39] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:39] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:39] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:39] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:39] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:39] [Low] [Telemetry] ALT: 3940ft | SPD: 98kts | HDG: 360° | PITCH: 45.0°
+[20:21:40] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:40] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:40] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:40] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:40] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:40] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:40] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:40] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:40] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:40] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:40] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:40] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:40] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:40] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:40] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:40] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:40] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:40] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:40] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:40] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:40] [Low] [Telemetry] ALT: 4014ft | SPD: 98kts | HDG: 360° | PITCH: 45.0°
+[20:21:41] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:41] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:41] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:41] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:41] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:41] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:41] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:41] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:41] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:41] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:41] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:41] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:41] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:41] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:41] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:41] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:41] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:41] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:41] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:41] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:41] [Low] [Telemetry] ALT: 4088ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:42] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:42] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:42] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:42] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:42] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:42] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:42] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:42] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:42] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:42] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:42] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:42] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:42] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:42] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:42] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:42] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:42] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:42] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:42] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:42] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:42] [Low] [Telemetry] ALT: 4162ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:43] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:43] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:43] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:43] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:43] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:43] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:43] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:43] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:43] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:43] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:43] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:43] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:43] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:43] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:43] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:43] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:43] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:43] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:43] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:43] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:43] [Low] [Telemetry] ALT: 4236ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:44] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:44] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:44] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:44] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:44] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:44] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:44] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:44] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:44] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:44] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:44] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:44] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:44] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:44] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:44] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:44] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:44] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:44] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:45] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:45] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:45] [Low] [Telemetry] ALT: 4310ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:45] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:45] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:45] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:45] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:45] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:45] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:45] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:45] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:45] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:45] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:45] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:45] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:45] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:45] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:45] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:45] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:45] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:45] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:46] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:46] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:46] [Low] [Telemetry] ALT: 4384ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:46] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:46] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:46] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:46] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:46] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:46] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:46] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:46] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:46] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:46] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:46] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:46] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:46] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:46] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:46] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:46] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:46] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:46] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:47] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:47] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:47] [Low] [Telemetry] ALT: 4458ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:47] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:47] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:47] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:47] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:47] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:47] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:47] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:47] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:47] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:47] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:47] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:47] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:47] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:47] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:47] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:47] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:47] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:47] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:48] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:48] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:48] [Low] [Telemetry] ALT: 4532ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:48] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:48] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:48] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:48] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:48] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:48] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:48] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:48] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:48] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:48] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:48] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:48] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:48] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:48] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:48] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:48] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:48] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:48] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:49] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:49] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:49] [Low] [Telemetry] ALT: 4607ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:49] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:49] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:49] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:49] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:49] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:49] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:49] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:49] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:49] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:49] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:49] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:49] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:49] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:49] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:49] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:49] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:49] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:49] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:50] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:50] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:50] [Low] [Telemetry] ALT: 4681ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:50] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:50] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:50] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:50] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:50] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:50] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:50] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:50] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:50] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:50] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:50] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:50] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:50] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:50] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:50] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:50] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:51] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:51] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:51] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:51] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:51] [Low] [Telemetry] ALT: 4755ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:51] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:51] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:51] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:51] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:51] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:51] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:51] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:51] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:51] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:51] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:51] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:51] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:51] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:51] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:51] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:51] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:52] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:52] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:52] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:52] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:52] [Low] [Telemetry] ALT: 4829ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:52] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:52] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:52] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:52] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:52] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:52] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:52] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:52] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:52] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:52] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:52] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:52] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:52] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:52] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:52] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:52] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:53] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:53] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:53] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:53] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:53] [Low] [Telemetry] ALT: 4904ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:53] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:53] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:53] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:53] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:53] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:53] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:53] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:53] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:53] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:53] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:53] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:53] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:53] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:53] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:53] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:53] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:54] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:54] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:54] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:54] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:54] [Low] [Telemetry] ALT: 4978ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:54] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:54] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:54] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:54] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:54] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:54] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:54] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:54] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:54] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:54] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:54] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:54] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:54] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:54] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:54] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:54] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:55] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:55] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:55] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:55] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:55] [Low] [Telemetry] ALT: 5052ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:55] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:55] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:55] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:55] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:55] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:55] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:55] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:55] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:55] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:55] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:55] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:55] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:55] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:55] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:55] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:55] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:56] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:56] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:56] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:56] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:56] [Low] [Telemetry] ALT: 5127ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:56] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:56] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:56] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:56] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:56] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:56] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:56] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:56] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:56] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:56] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:56] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:56] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:56] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:56] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:56] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:56] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:57] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:57] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:57] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:57] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:57] [Low] [Telemetry] ALT: 5201ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:57] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:57] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:57] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:57] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:57] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:57] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:57] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:57] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:57] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:57] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:57] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:57] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:57] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:57] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:58] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:58] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:58] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:58] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:58] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:58] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:58] [Low] [Telemetry] ALT: 5275ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:58] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:58] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:58] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:58] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:58] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:58] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:58] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:58] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:58] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:58] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:58] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:58] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:58] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:58] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:59] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:59] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:59] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:59] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:59] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:59] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:59] [Low] [Telemetry] ALT: 5350ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:21:59] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:59] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:59] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:59] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:59] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:59] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:59] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:59] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:59] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:59] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:59] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:59] [High] [Systems] System Autopilot damaged by 0.1%
+[20:21:59] [High] [Systems] System Navigation damaged by 0.1%
+[20:21:59] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:00] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:00] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:00] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:00] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:00] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:00] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:00] [Low] [Telemetry] ALT: 5424ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:22:00] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:00] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:00] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:00] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:00] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:00] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:00] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:00] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:00] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:00] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:00] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:00] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:00] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:00] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:01] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:01] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:01] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:01] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:01] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:01] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:01] [Low] [Telemetry] ALT: 5498ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:22:01] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:01] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:01] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:01] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:01] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:01] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:01] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:01] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:01] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:01] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:01] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:01] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:01] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:01] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:02] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:02] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:02] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:02] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:02] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:02] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:02] [Low] [Telemetry] ALT: 5573ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:22:02] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:02] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:02] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:02] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:02] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:02] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:02] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:02] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:02] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:02] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:02] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:02] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:02] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:02] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:03] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:03] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:03] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:03] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:03] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:03] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:03] [Low] [Telemetry] ALT: 5647ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:22:03] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:03] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:03] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:03] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:03] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:03] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:03] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:03] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:03] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:03] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:03] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:03] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:03] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:03] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:04] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:04] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:04] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:04] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:04] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:04] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:04] [Low] [Telemetry] ALT: 5721ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:22:04] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:04] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:04] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:04] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:04] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:04] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:04] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:04] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:04] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:04] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:04] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:04] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:05] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:05] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:05] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:05] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:05] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:05] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:05] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:05] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:05] [Low] [Telemetry] ALT: 5796ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:22:05] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:05] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:05] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:05] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:05] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:05] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:05] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:05] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:05] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:05] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:05] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:05] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:06] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:06] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:06] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:06] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:06] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:06] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:06] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:06] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:06] [Low] [Telemetry] ALT: 5870ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:22:06] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:06] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:06] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:06] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:06] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:06] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:06] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:06] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:06] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:06] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:06] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:06] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:07] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:07] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:07] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:07] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:07] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:07] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:07] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:07] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:07] [Low] [Telemetry] ALT: 5944ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:22:07] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:07] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:07] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:07] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:07] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:07] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:07] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:07] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:07] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:07] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:07] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:07] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:08] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:08] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:08] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:08] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:08] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:08] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:08] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:08] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:08] [Low] [Telemetry] ALT: 6018ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:22:08] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:08] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:08] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:08] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:08] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:08] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:08] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:08] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:08] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:08] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:08] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:08] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:09] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:09] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:09] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:09] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:09] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:09] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:09] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:09] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:09] [Low] [Telemetry] ALT: 6093ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:22:09] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:09] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:09] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:09] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:09] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:09] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:09] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:09] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:09] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:09] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:09] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:09] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:10] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:10] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:10] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:10] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:10] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:10] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:10] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:10] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:10] [Low] [Telemetry] ALT: 6167ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°
+[20:22:10] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:10] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:10] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:10] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:10] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:10] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:10] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:10] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:10] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:10] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:10] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:10] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:11] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:11] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:11] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:11] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:11] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:11] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:11] [High] [Systems] System Navigation damaged by 0.1%
+[20:22:11] [High] [Systems] System Autopilot damaged by 0.1%
+[20:22:11] [Low] [Telemetry] ALT: 6241ft | SPD: 99kts | HDG: 360° | PITCH: 45.0°

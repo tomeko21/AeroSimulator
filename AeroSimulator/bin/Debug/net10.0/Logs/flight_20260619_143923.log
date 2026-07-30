@@ -1,0 +1,328 @@
+[14:39:24] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[14:39:25] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[14:39:26] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[14:39:27] [Info] [Aircraft] State transitioned from [GROUND] to [TAXI]
+[14:39:27] [Low] [Telemetry] ALT: 0ft | SPD: 24kts | HDG: 360° | PITCH: 0.0°
+[14:39:28] [Low] [Telemetry] ALT: 0ft | SPD: 89kts | HDG: 360° | PITCH: 0.0°
+[14:39:29] [Info] [Aircraft] State transitioned from [TAXI] to [TAKEOFF]
+[14:39:29] [Low] [Telemetry] ALT: 22ft | SPD: 183kts | HDG: 360° | PITCH: 7.5°
+[14:39:30] [Info] [Aircraft] State transitioned from [TAKEOFF] to [CLIMB]
+[14:39:31] [Low] [Telemetry] ALT: 100ft | SPD: 255kts | HDG: 360° | PITCH: 7.5°
+[14:39:32] [Low] [Telemetry] ALT: 185ft | SPD: 302kts | HDG: 360° | PITCH: 7.5°
+[14:39:33] [Low] [Telemetry] ALT: 276ft | SPD: 341kts | HDG: 360° | PITCH: 7.5°
+[14:39:34] [Low] [Telemetry] ALT: 371ft | SPD: 373kts | HDG: 0° | PITCH: 7.5°
+[14:39:35] [Low] [Telemetry] ALT: 469ft | SPD: 399kts | HDG: 0° | PITCH: 7.5°
+[14:39:36] [Low] [Telemetry] ALT: 570ft | SPD: 420kts | HDG: 1° | PITCH: 7.5°
+[14:39:37] [Low] [Telemetry] ALT: 674ft | SPD: 438kts | HDG: 2° | PITCH: 7.5°
+[14:39:38] [Low] [Telemetry] ALT: 780ft | SPD: 452kts | HDG: 3° | PITCH: 7.5°
+[14:39:39] [Low] [Telemetry] ALT: 887ft | SPD: 463kts | HDG: 4° | PITCH: 7.5°
+[14:39:40] [Low] [Telemetry] ALT: 996ft | SPD: 473kts | HDG: 6° | PITCH: 7.5°
+[14:39:41] [Low] [Telemetry] ALT: 1105ft | SPD: 480kts | HDG: 7° | PITCH: 7.5°
+[14:39:42] [Low] [Telemetry] ALT: 1216ft | SPD: 487kts | HDG: 8° | PITCH: 7.5°
+[14:39:43] [Low] [Telemetry] ALT: 1327ft | SPD: 492kts | HDG: 10° | PITCH: 7.5°
+[14:39:44] [Low] [Telemetry] ALT: 1439ft | SPD: 496kts | HDG: 11° | PITCH: 7.5°
+[14:39:45] [Low] [Telemetry] ALT: 1551ft | SPD: 500kts | HDG: 12° | PITCH: 7.5°
+[14:39:46] [Low] [Telemetry] ALT: 1664ft | SPD: 502kts | HDG: 12° | PITCH: 7.5°
+[14:39:47] [Low] [Telemetry] ALT: 1777ft | SPD: 505kts | HDG: 13° | PITCH: 7.5°
+[14:39:48] [Low] [Telemetry] ALT: 1890ft | SPD: 507kts | HDG: 13° | PITCH: 7.5°
+[14:39:49] [Low] [Telemetry] ALT: 2003ft | SPD: 508kts | HDG: 13° | PITCH: 7.5°
+[14:39:50] [Low] [Telemetry] ALT: 2117ft | SPD: 509kts | HDG: 14° | PITCH: 7.5°
+[14:39:51] [Low] [Telemetry] ALT: 2231ft | SPD: 510kts | HDG: 14° | PITCH: 7.5°
+[14:39:52] [Low] [Telemetry] ALT: 2345ft | SPD: 511kts | HDG: 14° | PITCH: 7.5°
+[14:39:53] [Low] [Telemetry] ALT: 2459ft | SPD: 512kts | HDG: 14° | PITCH: 7.5°
+[14:39:54] [Low] [Telemetry] ALT: 2573ft | SPD: 513kts | HDG: 14° | PITCH: 7.5°
+[14:39:55] [Low] [Telemetry] ALT: 2687ft | SPD: 513kts | HDG: 15° | PITCH: 7.5°
+[14:39:56] [Low] [Telemetry] ALT: 2801ft | SPD: 513kts | HDG: 16° | PITCH: 7.5°
+[14:39:57] [Low] [Telemetry] ALT: 2915ft | SPD: 514kts | HDG: 17° | PITCH: 7.5°
+[14:39:58] [Low] [Telemetry] ALT: 3029ft | SPD: 514kts | HDG: 18° | PITCH: 7.5°
+[14:39:59] [Low] [Telemetry] ALT: 3144ft | SPD: 514kts | HDG: 19° | PITCH: 7.5°
+[14:40:00] [Low] [Telemetry] ALT: 3258ft | SPD: 514kts | HDG: 20° | PITCH: 7.5°
+[14:40:01] [Low] [Telemetry] ALT: 3372ft | SPD: 514kts | HDG: 22° | PITCH: 7.5°
+[14:40:02] [Low] [Telemetry] ALT: 3486ft | SPD: 515kts | HDG: 23° | PITCH: 7.5°
+[14:40:03] [Low] [Telemetry] ALT: 3601ft | SPD: 515kts | HDG: 24° | PITCH: 7.5°
+[14:40:04] [Info] [Anomalies] WEATHER UPDATE: CLEAR SKIES
+[14:40:04] [Low] [Telemetry] ALT: 3715ft | SPD: 515kts | HDG: 25° | PITCH: 7.5°
+[14:40:05] [Low] [Telemetry] ALT: 3843ft | SPD: 515kts | HDG: 27° | PITCH: 13.5°
+[14:40:06] [Low] [Telemetry] ALT: 4057ft | SPD: 515kts | HDG: 28° | PITCH: 23.5°
+[14:40:07] [Low] [Telemetry] ALT: 4353ft | SPD: 515kts | HDG: 29° | PITCH: 29.5°
+[14:40:08] [Low] [Telemetry] ALT: 4624ft | SPD: 515kts | HDG: 30° | PITCH: 21.5°
+[14:40:09] [Low] [Telemetry] ALT: 4808ft | SPD: 515kts | HDG: 31° | PITCH: 13.5°
+[14:40:10] [Low] [Telemetry] ALT: 4957ft | SPD: 515kts | HDG: 33° | PITCH: 11.5°
+[14:40:11] [Low] [Telemetry] ALT: 5101ft | SPD: 515kts | HDG: 33° | PITCH: 9.5°
+[14:40:12] [Low] [Telemetry] ALT: 5232ft | SPD: 515kts | HDG: 33° | PITCH: 9.5°
+[14:40:13] [Low] [Telemetry] ALT: 5364ft | SPD: 515kts | HDG: 33° | PITCH: 9.5°
+[14:40:14] [Low] [Telemetry] ALT: 5495ft | SPD: 515kts | HDG: 33° | PITCH: 9.5°
+[14:40:15] [Low] [Telemetry] ALT: 5627ft | SPD: 515kts | HDG: 32° | PITCH: 9.5°
+[14:40:16] [Low] [Telemetry] ALT: 5758ft | SPD: 515kts | HDG: 31° | PITCH: 9.5°
+[14:40:17] [Low] [Telemetry] ALT: 5890ft | SPD: 515kts | HDG: 29° | PITCH: 9.5°
+[14:40:18] [Low] [Telemetry] ALT: 6021ft | SPD: 515kts | HDG: 28° | PITCH: 9.5°
+[14:40:19] [Low] [Telemetry] ALT: 6153ft | SPD: 515kts | HDG: 27° | PITCH: 9.5°
+[14:40:20] [Low] [Telemetry] ALT: 6285ft | SPD: 515kts | HDG: 26° | PITCH: 9.5°
+[14:40:21] [High] [Anomalies] !! WARNING: SENSOR FAULT on SPD-SNS -- readings unreliable !!
+[14:40:21] [Low] [Telemetry] ALT: 6416ft | SPD: 515kts | HDG: 24° | PITCH: 9.5°
+[14:40:22] [Low] [Telemetry] ALT: 6548ft | SPD: 515kts | HDG: 23° | PITCH: 9.5°
+[14:40:23] [Low] [Telemetry] ALT: 6679ft | SPD: 515kts | HDG: 22° | PITCH: 9.5°
+[14:40:24] [Low] [Telemetry] ALT: 6811ft | SPD: 515kts | HDG: 21° | PITCH: 9.5°
+[14:40:25] [Low] [Telemetry] ALT: 6942ft | SPD: 515kts | HDG: 20° | PITCH: 9.5°
+[14:40:26] [Low] [Telemetry] ALT: 7074ft | SPD: 515kts | HDG: 18° | PITCH: 9.5°
+[14:40:27] [Low] [Telemetry] ALT: 7205ft | SPD: 515kts | HDG: 17° | PITCH: 9.5°
+[14:40:28] [Low] [Telemetry] ALT: 7337ft | SPD: 515kts | HDG: 16° | PITCH: 9.5°
+[14:40:29] [Low] [Telemetry] ALT: 7468ft | SPD: 515kts | HDG: 15° | PITCH: 9.5°
+[14:40:30] [Low] [Telemetry] ALT: 7600ft | SPD: 515kts | HDG: 13° | PITCH: 9.5°
+[14:40:31] [Low] [Telemetry] ALT: 7732ft | SPD: 515kts | HDG: 12° | PITCH: 9.5°
+[14:40:32] [Low] [Telemetry] ALT: 7863ft | SPD: 515kts | HDG: 11° | PITCH: 9.5°
+[14:40:33] [Low] [Telemetry] ALT: 7995ft | SPD: 515kts | HDG: 10° | PITCH: 9.5°
+[14:40:34] [Low] [Telemetry] ALT: 8126ft | SPD: 515kts | HDG: 9° | PITCH: 9.5°
+[14:40:35] [Low] [Telemetry] ALT: 8258ft | SPD: 515kts | HDG: 7° | PITCH: 9.5°
+[14:40:36] [Low] [Telemetry] ALT: 8389ft | SPD: 515kts | HDG: 6° | PITCH: 9.5°
+[14:40:37] [Low] [Telemetry] ALT: 8521ft | SPD: 515kts | HDG: 5° | PITCH: 9.5°
+[14:40:38] [Low] [Telemetry] ALT: 8652ft | SPD: 515kts | HDG: 4° | PITCH: 9.5°
+[14:40:40] [Low] [Telemetry] ALT: 8784ft | SPD: 515kts | HDG: 2° | PITCH: 9.5°
+[14:40:41] [Low] [Telemetry] ALT: 8915ft | SPD: 515kts | HDG: 1° | PITCH: 9.5°
+[14:40:42] [Low] [Telemetry] ALT: 9047ft | SPD: 515kts | HDG: 360° | PITCH: 9.5°
+[14:40:43] [Low] [Telemetry] ALT: 9178ft | SPD: 515kts | HDG: 359° | PITCH: 9.5°
+[14:40:44] [Low] [Telemetry] ALT: 9310ft | SPD: 515kts | HDG: 358° | PITCH: 9.5°
+[14:40:45] [Low] [Telemetry] ALT: 9442ft | SPD: 515kts | HDG: 356° | PITCH: 9.5°
+[14:40:46] [Low] [Telemetry] ALT: 9573ft | SPD: 515kts | HDG: 355° | PITCH: 9.5°
+[14:40:47] [Low] [Telemetry] ALT: 9705ft | SPD: 515kts | HDG: 354° | PITCH: 9.5°
+[14:40:48] [Low] [Telemetry] ALT: 9836ft | SPD: 515kts | HDG: 353° | PITCH: 9.5°
+[14:40:49] [Low] [Telemetry] ALT: 9968ft | SPD: 515kts | HDG: 351° | PITCH: 9.5°
+[14:40:50] [Low] [Telemetry] ALT: 10099ft | SPD: 515kts | HDG: 350° | PITCH: 9.5°
+[14:40:51] [Low] [Telemetry] ALT: 10231ft | SPD: 515kts | HDG: 349° | PITCH: 9.5°
+[14:40:52] [Low] [Telemetry] ALT: 10362ft | SPD: 515kts | HDG: 348° | PITCH: 9.5°
+[14:40:53] [Low] [Telemetry] ALT: 10494ft | SPD: 515kts | HDG: 347° | PITCH: 9.5°
+[14:40:54] [Low] [Telemetry] ALT: 10625ft | SPD: 515kts | HDG: 345° | PITCH: 9.5°
+[14:40:55] [Low] [Telemetry] ALT: 10757ft | SPD: 515kts | HDG: 344° | PITCH: 9.5°
+[14:40:56] [Low] [Telemetry] ALT: 10888ft | SPD: 515kts | HDG: 343° | PITCH: 9.5°
+[14:40:57] [Low] [Telemetry] ALT: 11020ft | SPD: 515kts | HDG: 342° | PITCH: 9.5°
+[14:40:58] [Low] [Telemetry] ALT: 11152ft | SPD: 515kts | HDG: 340° | PITCH: 9.5°
+[14:40:59] [Low] [Telemetry] ALT: 11283ft | SPD: 515kts | HDG: 339° | PITCH: 9.5°
+[14:41:00] [Low] [Telemetry] ALT: 11415ft | SPD: 515kts | HDG: 338° | PITCH: 9.5°
+[14:41:01] [Low] [Telemetry] ALT: 11546ft | SPD: 515kts | HDG: 337° | PITCH: 9.5°
+[14:41:01] [High] [Anomalies] !! WARNING: HIGH TURBULENCE -- sensor noise active !!
+[14:41:02] [Low] [Telemetry] ALT: 11638ft | SPD: 515kts | HDG: 336° | PITCH: 10.3°
+[14:41:03] [Low] [Telemetry] ALT: 11744ft | SPD: 514kts | HDG: 335° | PITCH: 10.4°
+[14:41:04] [Low] [Telemetry] ALT: 11922ft | SPD: 515kts | HDG: 335° | PITCH: 10.6°
+[14:41:05] [Low] [Telemetry] ALT: 12019ft | SPD: 510kts | HDG: 336° | PITCH: 10.5°
+[14:41:06] [Low] [Telemetry] ALT: 12130ft | SPD: 513kts | HDG: 337° | PITCH: 10.2°
+[14:41:07] [Low] [Telemetry] ALT: 12247ft | SPD: 511kts | HDG: 338° | PITCH: 9.5°
+[14:41:08] [Low] [Telemetry] ALT: 12430ft | SPD: 512kts | HDG: 339° | PITCH: 10.2°
+[14:41:09] [Low] [Telemetry] ALT: 12531ft | SPD: 511kts | HDG: 340° | PITCH: 9.9°
+[14:41:10] [Low] [Telemetry] ALT: 12688ft | SPD: 510kts | HDG: 341° | PITCH: 9.9°
+[14:41:11] [Low] [Telemetry] ALT: 12751ft | SPD: 508kts | HDG: 343° | PITCH: 10.4°
+[14:41:12] [Low] [Telemetry] ALT: 12922ft | SPD: 507kts | HDG: 344° | PITCH: 11.2°
+[14:41:13] [Low] [Telemetry] ALT: 12993ft | SPD: 506kts | HDG: 344° | PITCH: 11.1°
+[14:41:14] [Low] [Telemetry] ALT: 13167ft | SPD: 508kts | HDG: 344° | PITCH: 11.1°
+[14:41:15] [Low] [Telemetry] ALT: 13275ft | SPD: 507kts | HDG: 344° | PITCH: 10.8°
+[14:41:16] [Low] [Telemetry] ALT: 13402ft | SPD: 506kts | HDG: 343° | PITCH: 10.9°
+[14:41:17] [Low] [Telemetry] ALT: 13555ft | SPD: 510kts | HDG: 342° | PITCH: 11.1°
+[14:41:18] [Low] [Telemetry] ALT: 13660ft | SPD: 511kts | HDG: 341° | PITCH: 11.2°
+[14:41:19] [Low] [Telemetry] ALT: 13807ft | SPD: 508kts | HDG: 339° | PITCH: 11.2°
+[14:41:20] [Low] [Telemetry] ALT: 13931ft | SPD: 509kts | HDG: 338° | PITCH: 11.2°
+[14:41:21] [Low] [Telemetry] ALT: 14059ft | SPD: 509kts | HDG: 337° | PITCH: 11.1°
+[14:41:22] [Low] [Telemetry] ALT: 14177ft | SPD: 513kts | HDG: 336° | PITCH: 9.5°
+[14:41:23] [Info] [Aircraft] State transitioned from [CLIMB] to [CRUISE]
+[14:41:23] [Low] [Telemetry] ALT: 14279ft | SPD: 513kts | HDG: 335° | PITCH: 1.2°
+[14:41:24] [Low] [Telemetry] ALT: 14309ft | SPD: 514kts | HDG: 333° | PITCH: 2.9°
+[14:41:25] [Low] [Telemetry] ALT: 14319ft | SPD: 512kts | HDG: 332° | PITCH: 0.9°
+[14:41:26] [Low] [Telemetry] ALT: 14315ft | SPD: 511kts | HDG: 331° | PITCH: 0.6°
+[14:41:27] [Info] [Aircraft] State transitioned from [CRUISE] to [CLIMB]
+[14:41:27] [Low] [Telemetry] ALT: 14401ft | SPD: 509kts | HDG: 330° | PITCH: 4.3°
+[14:41:28] [Info] [Anomalies] WEATHER UPDATE: CROSSWIND
+[14:41:28] [Low] [Telemetry] ALT: 14419ft | SPD: 507kts | HDG: 329° | PITCH: 4.5°
+[14:41:29] [Low] [Telemetry] ALT: 14491ft | SPD: 510kts | HDG: 327° | PITCH: 3.9°
+[14:41:30] [Low] [Telemetry] ALT: 14586ft | SPD: 496kts | HDG: 326° | PITCH: 11.7°
+[14:41:31] [Low] [Telemetry] ALT: 14788ft | SPD: 435kts | HDG: 325° | PITCH: 21.2°
+[14:41:32] [Low] [Telemetry] ALT: 15012ft | SPD: 351kts | HDG: 323° | PITCH: 23.8°
+[14:41:33] [Low] [Telemetry] ALT: 15092ft | SPD: 287kts | HDG: 321° | PITCH: 24.2°
+[14:41:34] [Low] [Telemetry] ALT: 15212ft | SPD: 236kts | HDG: 319° | PITCH: 23.8°
+[14:41:35] [Low] [Telemetry] ALT: 15363ft | SPD: 191kts | HDG: 316° | PITCH: 27.9°
+[14:41:36] [Low] [Telemetry] ALT: 15495ft | SPD: 156kts | HDG: 312° | PITCH: 26.0°
+[14:41:37] [Info] [Aircraft] State transitioned from [CLIMB] to [DESCENT]
+[14:41:37] [Low] [Telemetry] ALT: 15589ft | SPD: 129kts | HDG: 308° | PITCH: -10.2°
+[14:41:38] [Low] [Telemetry] ALT: 15568ft | SPD: 134kts | HDG: 303° | PITCH: -11.9°
+[14:41:39] [Low] [Telemetry] ALT: 15482ft | SPD: 131kts | HDG: 298° | PITCH: -9.8°
+[14:41:40] [Low] [Telemetry] ALT: 15408ft | SPD: 132kts | HDG: 294° | PITCH: -14.1°
+[14:41:41] [Low] [Telemetry] ALT: 15297ft | SPD: 166kts | HDG: 289° | PITCH: -24.2°
+[14:41:42] [Low] [Telemetry] ALT: 15132ft | SPD: 227kts | HDG: 286° | PITCH: -34.3°
+[14:41:43] [Low] [Telemetry] ALT: 14968ft | SPD: 275kts | HDG: 284° | PITCH: -38.6°
+[14:41:44] [Low] [Telemetry] ALT: 14688ft | SPD: 313kts | HDG: 282° | PITCH: -38.8°
+[14:41:45] [Low] [Telemetry] ALT: 14415ft | SPD: 346kts | HDG: 280° | PITCH: -38.6°
+[14:41:46] [Low] [Telemetry] ALT: 14241ft | SPD: 376kts | HDG: 278° | PITCH: -38.7°
+[14:41:48] [Low] [Telemetry] ALT: 13954ft | SPD: 397kts | HDG: 276° | PITCH: -38.7°
+[14:41:49] [Low] [Telemetry] ALT: 13698ft | SPD: 413kts | HDG: 275° | PITCH: -38.4°
+[14:41:50] [Low] [Telemetry] ALT: 13443ft | SPD: 430kts | HDG: 273° | PITCH: -37.9°
+[14:41:51] [Low] [Telemetry] ALT: 13132ft | SPD: 443kts | HDG: 272° | PITCH: -37.7°
+[14:41:52] [Low] [Telemetry] ALT: 12870ft | SPD: 452kts | HDG: 271° | PITCH: -38.1°
+[14:41:53] [Low] [Telemetry] ALT: 12545ft | SPD: 459kts | HDG: 270° | PITCH: -38.5°
+[14:41:54] [Low] [Telemetry] ALT: 12241ft | SPD: 469kts | HDG: 268° | PITCH: -38.2°
+[14:41:55] [Low] [Telemetry] ALT: 11925ft | SPD: 472kts | HDG: 267° | PITCH: -37.7°
+[14:41:56] [Low] [Telemetry] ALT: 11544ft | SPD: 477kts | HDG: 266° | PITCH: -37.6°
+[14:41:57] [Low] [Telemetry] ALT: 11207ft | SPD: 481kts | HDG: 265° | PITCH: -37.6°
+[14:41:58] [Low] [Telemetry] ALT: 10869ft | SPD: 487kts | HDG: 265° | PITCH: -37.3°
+[14:41:59] [Low] [Telemetry] ALT: 10532ft | SPD: 489kts | HDG: 264° | PITCH: -37.6°
+[14:42:00] [Low] [Telemetry] ALT: 10194ft | SPD: 490kts | HDG: 262° | PITCH: -36.8°
+[14:42:01] [Low] [Telemetry] ALT: 9876ft | SPD: 491kts | HDG: 261° | PITCH: -37.0°
+[14:42:02] [Low] [Telemetry] ALT: 9562ft | SPD: 491kts | HDG: 260° | PITCH: -36.8°
+[14:42:03] [Low] [Telemetry] ALT: 9190ft | SPD: 494kts | HDG: 259° | PITCH: -36.9°
+[14:42:04] [Low] [Telemetry] ALT: 8890ft | SPD: 493kts | HDG: 257° | PITCH: -37.2°
+[14:42:05] [Low] [Telemetry] ALT: 8591ft | SPD: 488kts | HDG: 256° | PITCH: -37.9°
+[14:42:06] [Low] [Telemetry] ALT: 8237ft | SPD: 472kts | HDG: 255° | PITCH: -37.9°
+[14:42:07] [Low] [Telemetry] ALT: 7978ft | SPD: 428kts | HDG: 253° | PITCH: -37.6°
+[14:42:08] [Low] [Telemetry] ALT: 7663ft | SPD: 391kts | HDG: 252° | PITCH: -38.4°
+[14:42:09] [Low] [Telemetry] ALT: 7427ft | SPD: 365kts | HDG: 250° | PITCH: -38.2°
+[14:42:10] [Low] [Telemetry] ALT: 7233ft | SPD: 343kts | HDG: 248° | PITCH: -37.6°
+[14:42:11] [Low] [Telemetry] ALT: 7041ft | SPD: 355kts | HDG: 247° | PITCH: -33.2°
+[14:42:12] [Low] [Telemetry] ALT: 6775ft | SPD: 384kts | HDG: 245° | PITCH: -25.8°
+[14:42:13] [Low] [Telemetry] ALT: 6622ft | SPD: 400kts | HDG: 243° | PITCH: -25.3°
+[14:42:14] [Low] [Telemetry] ALT: 6411ft | SPD: 415kts | HDG: 242° | PITCH: -25.6°
+[14:42:15] [Low] [Telemetry] ALT: 6187ft | SPD: 431kts | HDG: 240° | PITCH: -22.0°
+[14:42:16] [Low] [Telemetry] ALT: 5994ft | SPD: 441kts | HDG: 239° | PITCH: -22.5°
+[14:42:17] [Low] [Telemetry] ALT: 5746ft | SPD: 450kts | HDG: 238° | PITCH: -18.2°
+[14:42:18] [Low] [Telemetry] ALT: 5655ft | SPD: 456kts | HDG: 237° | PITCH: -16.7°
+[14:42:19] [Low] [Telemetry] ALT: 5537ft | SPD: 457kts | HDG: 235° | PITCH: -14.2°
+[14:42:20] [Low] [Telemetry] ALT: 5351ft | SPD: 438kts | HDG: 234° | PITCH: -22.8°
+[14:42:21] [Low] [Telemetry] ALT: 5175ft | SPD: 443kts | HDG: 233° | PITCH: -34.9°
+[14:42:22] [Low] [Telemetry] ALT: 4802ft | SPD: 450kts | HDG: 232° | PITCH: -45.1°
+[14:42:23] [Low] [Telemetry] ALT: 4405ft | SPD: 456kts | HDG: 231° | PITCH: -44.8°
+[14:42:24] [Low] [Telemetry] ALT: 4003ft | SPD: 464kts | HDG: 229° | PITCH: -44.8°
+[14:42:25] [Low] [Telemetry] ALT: 3628ft | SPD: 473kts | HDG: 228° | PITCH: -44.6°
+[14:42:26] [Low] [Telemetry] ALT: 3213ft | SPD: 477kts | HDG: 227° | PITCH: -42.7°
+[14:42:26] [Info] [Anomalies] WEATHER UPDATE: CLEAR SKIES
+[14:42:27] [Low] [Telemetry] ALT: 2827ft | SPD: 480kts | HDG: 226° | PITCH: -36.6°
+[14:42:28] [Low] [Telemetry] ALT: 2606ft | SPD: 479kts | HDG: 225° | PITCH: -30.2°
+[14:42:29] [Low] [Telemetry] ALT: 2367ft | SPD: 482kts | HDG: 224° | PITCH: -25.7°
+[14:42:30] [Low] [Telemetry] ALT: 2186ft | SPD: 481kts | HDG: 223° | PITCH: -22.6°
+[14:42:31] [Low] [Telemetry] ALT: 1936ft | SPD: 485kts | HDG: 222° | PITCH: -22.8°
+[14:42:32] [Low] [Telemetry] ALT: 1805ft | SPD: 489kts | HDG: 221° | PITCH: -17.0°
+[14:42:33] [Low] [Telemetry] ALT: 1691ft | SPD: 487kts | HDG: 220° | PITCH: -12.5°
+[14:42:34] [Low] [Telemetry] ALT: 1636ft | SPD: 494kts | HDG: 219° | PITCH: -12.4°
+[14:42:35] [Low] [Telemetry] ALT: 1530ft | SPD: 494kts | HDG: 218° | PITCH: -10.5°
+[14:42:36] [Low] [Telemetry] ALT: 1438ft | SPD: 494kts | HDG: 217° | PITCH: -7.9°
+[14:42:37] [Low] [Telemetry] ALT: 1419ft | SPD: 498kts | HDG: 216° | PITCH: -7.6°
+[14:42:38] [Low] [Telemetry] ALT: 1342ft | SPD: 497kts | HDG: 215° | PITCH: -7.6°
+[14:42:39] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[14:42:39] [Low] [Telemetry] ALT: 1212ft | SPD: 482kts | HDG: 214° | PITCH: -6.0°
+[14:42:39] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[14:42:40] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[14:42:40] [Low] [Telemetry] ALT: 1091ft | SPD: 412kts | HDG: 213° | PITCH: -6.4°
+[14:42:41] [Low] [Telemetry] ALT: 1039ft | SPD: 352kts | HDG: 212° | PITCH: -6.3°
+[14:42:42] [Low] [Telemetry] ALT: 939ft | SPD: 295kts | HDG: 210° | PITCH: -6.2°
+[14:42:43] [Low] [Telemetry] ALT: 876ft | SPD: 251kts | HDG: 208° | PITCH: -6.6°
+[14:42:44] [Low] [Telemetry] ALT: 863ft | SPD: 211kts | HDG: 206° | PITCH: -4.0°
+[14:42:45] [Low] [Telemetry] ALT: 859ft | SPD: 184kts | HDG: 203° | PITCH: -5.5°
+[14:42:46] [Low] [Telemetry] ALT: 883ft | SPD: 167kts | HDG: 200° | PITCH: -3.0°
+[14:42:47] [Low] [Telemetry] ALT: 907ft | SPD: 159kts | HDG: 197° | PITCH: -0.6°
+[14:42:48] [Low] [Telemetry] ALT: 942ft | SPD: 154kts | HDG: 193° | PITCH: -1.1°
+[14:42:49] [Low] [Telemetry] ALT: 974ft | SPD: 152kts | HDG: 189° | PITCH: -0.7°
+[14:42:50] [Low] [Telemetry] ALT: 977ft | SPD: 137kts | HDG: 186° | PITCH: 0.3°
+[14:42:51] [Low] [Telemetry] ALT: 951ft | SPD: 114kts | HDG: 182° | PITCH: -10.1°
+[14:42:52] [Low] [Telemetry] ALT: 899ft | SPD: 87kts | HDG: 176° | PITCH: -9.9°
+[14:42:53] [Low] [Telemetry] ALT: 827ft | SPD: 93kts | HDG: 170° | PITCH: -10.1°
+[14:42:54] [Low] [Telemetry] ALT: 861ft | SPD: 100kts | HDG: 164° | PITCH: -9.9°
+[14:42:56] [Low] [Telemetry] ALT: 786ft | SPD: 113kts | HDG: 159° | PITCH: -10.1°
+[14:42:57] [Low] [Telemetry] ALT: 756ft | SPD: 137kts | HDG: 155° | PITCH: -6.0°
+[14:42:58] [Low] [Telemetry] ALT: 778ft | SPD: 158kts | HDG: 151° | PITCH: -0.2°
+[14:42:59] [Low] [Telemetry] ALT: 788ft | SPD: 172kts | HDG: 148° | PITCH: -2.8°
+[14:43:00] [Low] [Telemetry] ALT: 757ft | SPD: 188kts | HDG: 144° | PITCH: -2.7°
+[14:43:01] [Low] [Telemetry] ALT: 780ft | SPD: 191kts | HDG: 141° | PITCH: -1.8°
+[14:43:02] [Low] [Telemetry] ALT: 746ft | SPD: 201kts | HDG: 138° | PITCH: -1.9°
+[14:43:03] [Low] [Telemetry] ALT: 698ft | SPD: 211kts | HDG: 136° | PITCH: -1.4°
+[14:43:03] [Info] [Anomalies] LANDING PHASE IS AUTOMATIC - use [Y] below 650 ft for auto-land assist
+[14:43:04] [Low] [Telemetry] ALT: 688ft | SPD: 216kts | HDG: 133° | PITCH: -1.4°
+[14:43:04] [Info] [Anomalies] LANDING PHASE IS AUTOMATIC - use [Y] below 650 ft for auto-land assist
+[14:43:04] [Info] [Anomalies] WEATHER UPDATE: CLEAR SKIES
+[14:43:04] [Info] [Anomalies] LANDING PHASE IS AUTOMATIC - use [Y] below 650 ft for auto-land assist
+[14:43:05] [Info] [Anomalies] LANDING PHASE IS AUTOMATIC - use [Y] below 650 ft for auto-land assist
+[14:43:05] [Low] [Telemetry] ALT: 715ft | SPD: 222kts | HDG: 130° | PITCH: -1.4°
+[14:43:05] [Info] [Anomalies] LANDING PHASE IS AUTOMATIC - use [Y] below 650 ft for auto-land assist
+[14:43:05] [Info] [Anomalies] LANDING PHASE IS AUTOMATIC - use [Y] below 650 ft for auto-land assist
+[14:43:06] [Low] [Telemetry] ALT: 732ft | SPD: 229kts | HDG: 127° | PITCH: -1.2°
+[14:43:07] [Low] [Telemetry] ALT: 695ft | SPD: 229kts | HDG: 125° | PITCH: -0.8°
+[14:43:08] [Low] [Telemetry] ALT: 757ft | SPD: 235kts | HDG: 122° | PITCH: -0.4°
+[14:43:09] [Low] [Telemetry] ALT: 792ft | SPD: 247kts | HDG: 120° | PITCH: 0.0°
+[14:43:10] [Low] [Telemetry] ALT: 781ft | SPD: 248kts | HDG: 117° | PITCH: 0.0°
+[14:43:11] [Low] [Telemetry] ALT: 783ft | SPD: 249kts | HDG: 115° | PITCH: 0.4°
+[14:43:12] [Low] [Telemetry] ALT: 792ft | SPD: 252kts | HDG: 112° | PITCH: 1.0°
+[14:43:13] [Low] [Telemetry] ALT: 776ft | SPD: 254kts | HDG: 110° | PITCH: 1.2°
+[14:43:14] [Low] [Telemetry] ALT: 821ft | SPD: 251kts | HDG: 107° | PITCH: 1.4°
+[14:43:15] [Low] [Telemetry] ALT: 831ft | SPD: 248kts | HDG: 105° | PITCH: 1.1°
+[14:43:16] [Low] [Telemetry] ALT: 883ft | SPD: 249kts | HDG: 102° | PITCH: 1.1°
+[14:43:17] [Low] [Telemetry] ALT: 861ft | SPD: 249kts | HDG: 100° | PITCH: 0.5°
+[14:43:17] [Info] [Anomalies] AUTO-LAND ARMED ONLY BELOW 650 FT AGL
+[14:43:18] [Low] [Telemetry] ALT: 838ft | SPD: 248kts | HDG: 97° | PITCH: 0.7°
+[14:43:19] [Low] [Telemetry] ALT: 807ft | SPD: 241kts | HDG: 95° | PITCH: 1.3°
+[14:43:20] [Low] [Telemetry] ALT: 799ft | SPD: 230kts | HDG: 92° | PITCH: -0.0°
+[14:43:21] [Low] [Telemetry] ALT: 839ft | SPD: 223kts | HDG: 90° | PITCH: -2.2°
+[14:43:22] [Low] [Telemetry] ALT: 829ft | SPD: 215kts | HDG: 87° | PITCH: -1.7°
+[14:43:23] [Low] [Telemetry] ALT: 799ft | SPD: 212kts | HDG: 84° | PITCH: -1.3°
+[14:43:24] [Low] [Telemetry] ALT: 691ft | SPD: 210kts | HDG: 81° | PITCH: -1.2°
+[14:43:25] [Low] [Telemetry] ALT: 690ft | SPD: 206kts | HDG: 78° | PITCH: -1.5°
+[14:43:26] [Low] [Telemetry] ALT: 629ft | SPD: 204kts | HDG: 75° | PITCH: -1.3°
+[14:43:26] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:27] [Low] [Telemetry] ALT: 648ft | SPD: 180kts | HDG: 72° | PITCH: -1.5°
+[14:43:28] [Low] [Telemetry] ALT: 598ft | SPD: 172kts | HDG: 69° | PITCH: -1.4°
+[14:43:29] [Low] [Telemetry] ALT: 561ft | SPD: 165kts | HDG: 65° | PITCH: -1.5°
+[14:43:30] [Low] [Telemetry] ALT: 606ft | SPD: 164kts | HDG: 62° | PITCH: -1.4°
+[14:43:31] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:31] [Low] [Telemetry] ALT: 605ft | SPD: 161kts | HDG: 59° | PITCH: -1.5°
+[14:43:31] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:31] [Critical] [Anomalies] !! MAYDAY: DECOMPRESSION -- DESCEND IMMEDIATELY TO 10 000 FT !!
+[14:43:32] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:32] [Low] [Telemetry] ALT: 589ft | SPD: 161kts | HDG: 55° | PITCH: -1.6°
+[14:43:32] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:33] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:33] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:33] [Low] [Telemetry] ALT: 559ft | SPD: 162kts | HDG: 51° | PITCH: -1.4°
+[14:43:33] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:33] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:34] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:34] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:34] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:34] [Low] [Telemetry] ALT: 568ft | SPD: 164kts | HDG: 48° | PITCH: -1.6°
+[14:43:34] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:34] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:35] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:43:35] [Low] [Telemetry] ALT: 531ft | SPD: 166kts | HDG: 44° | PITCH: -1.4°
+[14:43:36] [Low] [Telemetry] ALT: 530ft | SPD: 166kts | HDG: 40° | PITCH: -1.5°
+[14:43:37] [Low] [Telemetry] ALT: 558ft | SPD: 163kts | HDG: 37° | PITCH: -1.4°
+[14:43:38] [Low] [Telemetry] ALT: 513ft | SPD: 163kts | HDG: 33° | PITCH: -1.4°
+[14:43:39] [Low] [Telemetry] ALT: 452ft | SPD: 161kts | HDG: 29° | PITCH: -1.6°
+[14:43:40] [Low] [Telemetry] ALT: 456ft | SPD: 165kts | HDG: 25° | PITCH: -1.6°
+[14:43:41] [Low] [Telemetry] ALT: 487ft | SPD: 166kts | HDG: 22° | PITCH: -1.6°
+[14:43:42] [Low] [Telemetry] ALT: 472ft | SPD: 169kts | HDG: 18° | PITCH: -1.6°
+[14:43:43] [Low] [Telemetry] ALT: 417ft | SPD: 171kts | HDG: 14° | PITCH: -1.3°
+[14:43:44] [Low] [Telemetry] ALT: 375ft | SPD: 166kts | HDG: 11° | PITCH: -1.4°
+[14:43:45] [Low] [Telemetry] ALT: 332ft | SPD: 167kts | HDG: 7° | PITCH: -1.5°
+[14:43:46] [Low] [Telemetry] ALT: 299ft | SPD: 166kts | HDG: 4° | PITCH: -1.7°
+[14:43:47] [Low] [Telemetry] ALT: 333ft | SPD: 163kts | HDG: 0° | PITCH: -1.7°
+[14:43:48] [Low] [Telemetry] ALT: 302ft | SPD: 163kts | HDG: 357° | PITCH: -1.4°
+[14:43:49] [Low] [Telemetry] ALT: 247ft | SPD: 166kts | HDG: 354° | PITCH: -1.4°
+[14:43:50] [Low] [Telemetry] ALT: 305ft | SPD: 161kts | HDG: 351° | PITCH: -1.3°
+[14:43:51] [Low] [Telemetry] ALT: 266ft | SPD: 163kts | HDG: 347° | PITCH: -1.4°
+[14:43:52] [Low] [Telemetry] ALT: 215ft | SPD: 163kts | HDG: 344° | PITCH: -1.4°
+[14:43:53] [Low] [Telemetry] ALT: 168ft | SPD: 164kts | HDG: 342° | PITCH: -1.3°
+[14:43:54] [Low] [Telemetry] ALT: 159ft | SPD: 164kts | HDG: 342° | PITCH: -1.3°
+[14:43:55] [Low] [Telemetry] ALT: 169ft | SPD: 164kts | HDG: 342° | PITCH: -1.5°
+[14:43:56] [Low] [Telemetry] ALT: 187ft | SPD: 166kts | HDG: 345° | PITCH: -1.4°
+[14:43:57] [Low] [Telemetry] ALT: 229ft | SPD: 164kts | HDG: 348° | PITCH: -1.4°
+[14:43:58] [Low] [Telemetry] ALT: 247ft | SPD: 160kts | HDG: 352° | PITCH: -1.4°
+[14:43:59] [Low] [Telemetry] ALT: 242ft | SPD: 163kts | HDG: 356° | PITCH: -1.5°
+[14:44:00] [Low] [Telemetry] ALT: 215ft | SPD: 163kts | HDG: 0° | PITCH: -1.5°
+[14:44:01] [Low] [Telemetry] ALT: 200ft | SPD: 165kts | HDG: 4° | PITCH: -1.4°
+[14:44:02] [Low] [Telemetry] ALT: 225ft | SPD: 164kts | HDG: 8° | PITCH: -1.4°
+[14:44:03] [Low] [Telemetry] ALT: 186ft | SPD: 164kts | HDG: 12° | PITCH: -1.6°
+[14:44:04] [Low] [Telemetry] ALT: 203ft | SPD: 162kts | HDG: 16° | PITCH: -1.3°
+[14:44:06] [Low] [Telemetry] ALT: 175ft | SPD: 165kts | HDG: 20° | PITCH: -1.4°
+[14:44:07] [Low] [Telemetry] ALT: 152ft | SPD: 167kts | HDG: 23° | PITCH: -1.5°
+[14:44:08] [Low] [Telemetry] ALT: 135ft | SPD: 165kts | HDG: 27° | PITCH: -1.5°
+[14:44:09] [Low] [Telemetry] ALT: 110ft | SPD: 164kts | HDG: 31° | PITCH: -1.3°
+[14:44:10] [Low] [Telemetry] ALT: 77ft | SPD: 152kts | HDG: 34° | PITCH: 1.9°
+[14:44:11] [Low] [Telemetry] ALT: 69ft | SPD: 147kts | HDG: 38° | PITCH: -1.4°
+[14:44:12] [Low] [Telemetry] ALT: 125ft | SPD: 152kts | HDG: 42° | PITCH: -1.4°
+[14:44:13] [Low] [Telemetry] ALT: 98ft | SPD: 160kts | HDG: 46° | PITCH: -1.6°
+[14:44:14] [Low] [Telemetry] ALT: 25ft | SPD: 150kts | HDG: 50° | PITCH: 2.2°
+[14:44:14] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[14:44:15] [Low] [Telemetry] ALT: 25ft | SPD: 145kts | HDG: 54° | PITCH: 1.9°
+[14:44:15] [Critical] [Systems] CRASH LANDING - gear-down touchdown unstable: speed 145/270 kt, descent 140/1100 ft/min, pitch 2.2/14.0 deg, roll 27.8/7.0 deg, runway heading error 77 deg
+[14:44:15] [Critical] [DamageModel] GAME OVER: gear-down touchdown unstable: speed 145/270 kt, descent 140/1100 ft/min, pitch 2.2/14.0 deg, roll 27.8/7.0 deg, runway heading error 77 deg

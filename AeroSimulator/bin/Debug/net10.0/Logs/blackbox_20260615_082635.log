@@ -1,0 +1,1119 @@
+================================================================================
+                  BLACKBOX FLIGHT DATA RECORDER DUMP
+                  TIMESTAMP: 6/15/2026 8:26:35 AM
+================================================================================
+[08:19:12.343] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:13.483] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:14.498] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:15.511] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:16.523] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:17.537] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:18.551] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:18.654] [INFO] [AIRCRAFT] State transitioned from [GROUND] to [TAXI]
+[08:19:18.655] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[08:19:19.563] [LOW] [TELEMETRY] ALT: 0ft | SPD: 12kts | HDG: 360° | PITCH: 0.0°
+[08:19:20.580] [LOW] [TELEMETRY] ALT: 0ft | SPD: 10kts | HDG: 360° | PITCH: 0.0°
+[08:19:21.086] [CRITICAL] [AIRCRAFT] MAYDAY: Emergency state declared.
+[08:19:21.087] [CRITICAL] [ANOMALIES] MAYDAY, MAYDAY, MAYDAY! Emergency state declared.
+[08:19:21.088] [INFO] [AIRCRAFT] State transitioned from [TAXI] to [EMERGENCY]
+[08:19:21.088] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:21.595] [CRITICAL] [ANOMALIES] CRITICAL: FLIGHT ENVELOPE COMPROMISED. MANUAL CONTROL ONLY.
+[08:19:21.595] [INFO] [AIRCRAFT] State transitioned from [EMERGENCY] to [CRITICAL]
+[08:19:21.596] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:21.596] [LOW] [TELEMETRY] ALT: 0ft | SPD: 7kts | HDG: 360° | PITCH: 0.0°
+[08:19:22.304] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:22.609] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:22.609] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:22.813] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:23.422] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:23.625] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:23.726] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:23.929] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:24.233] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:24.537] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[08:19:24.638] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:24.839] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[08:19:24.941] [INFO] [COMMANDS] SetHeading: Roll right
+[08:19:25.145] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:19:25.346] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:19:25.549] [INFO] [COMMANDS] SetHeading: Roll right
+[08:19:25.650] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:25.751] [INFO] [COMMANDS] SetHeading: Roll right
+[08:19:25.853] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:26.056] [INFO] [COMMANDS] Spoilers: Toggle spoilers
+[08:19:26.665] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:27.680] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:28.696] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:28.798] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:29.000] [INFO] [COMMANDS] SetHeading: Roll right
+[08:19:29.202] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:29.405] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:29.608] [INFO] [COMMANDS] SetHeading: Roll left
+[08:19:29.710] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:29.912] [INFO] [COMMANDS] SetHeading: Roll left
+[08:19:30.013] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:30.317] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:30.622] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:30.723] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:19:30.723] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:30.825] [INFO] [COMMANDS] SetHeading: Roll right
+[08:19:31.029] [INFO] [COMMANDS] ResolveAnomaly: Attempted current anomaly resolution
+[08:19:31.029] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:31.230] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:31.331] [INFO] [COMMANDS] ResolveAnomaly: Attempted current anomaly resolution
+[08:19:31.433] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[08:19:31.433] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:31.637] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:19:31.738] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:31.839] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:19:32.042] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:19:32.042] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[08:19:32.245] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:32.245] [INFO] [COMMANDS] SetHeading: Roll left
+[08:19:32.346] [INFO] [COMMANDS] ResolveAnomaly: Attempted current anomaly resolution
+[08:19:32.448] [INFO] [COMMANDS] SetHeading: Roll left
+[08:19:32.448] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:32.651] [INFO] [COMMANDS] SetHeading: Roll left
+[08:19:32.651] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:32.752] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:19:32.752] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[08:19:32.752] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:32.853] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:33.158] [INFO] [COMMANDS] SetHeading: Roll left
+[08:19:33.361] [INFO] [COMMANDS] ToggleAutopilot: Autopilot toggled
+[08:19:33.564] [INFO] [COMMANDS] FireSuppression: Extinguish engine fires
+[08:19:33.766] [INFO] [COMMANDS] FireSuppression: Extinguish engine fires
+[08:19:33.766] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:33.867] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[08:19:33.968] [INFO] [COMMANDS] Spoilers: Toggle spoilers
+[08:19:34.273] [INFO] [COMMANDS] ResolveAnomaly: Attempted current anomaly resolution
+[08:19:34.273] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:34.476] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:19:34.477] [INFO] [COMMANDS] ResolveAnomaly: Attempted current anomaly resolution
+[08:19:34.680] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:19:34.782] [INFO] [COMMANDS] ResolveAnomaly: Attempted current anomaly resolution
+[08:19:34.782] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:34.883] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:19:35.391] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:19:35.696] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:19:35.798] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:36.811] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:37.828] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:38.844] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:39.860] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:40.876] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:41.892] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:42.908] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:43.991] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:45.007] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:46.021] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:47.038] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:48.053] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[08:19:48.155] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:48.358] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:48.560] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:48.763] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:48.864] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:49.066] [LOW] [TELEMETRY] ALT: 0ft | SPD: 17kts | HDG: 360° | PITCH: 0.0°
+[08:19:49.168] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:49.269] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:49.471] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:49.675] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:49.878] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:50.081] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:50.081] [LOW] [TELEMETRY] ALT: 0ft | SPD: 81kts | HDG: 360° | PITCH: 0.0°
+[08:19:50.284] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:50.487] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:50.691] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:50.893] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:51.095] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:51.095] [LOW] [TELEMETRY] ALT: 0ft | SPD: 147kts | HDG: 360° | PITCH: 0.0°
+[08:19:51.298] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:51.501] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:51.704] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:51.906] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:52.007] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:52.109] [LOW] [TELEMETRY] ALT: 0ft | SPD: 201kts | HDG: 360° | PITCH: 0.0°
+[08:19:52.210] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:52.413] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:52.616] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:52.819] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:19:53.123] [LOW] [TELEMETRY] ALT: 0ft | SPD: 245kts | HDG: 360° | PITCH: 0.0°
+[08:19:54.137] [LOW] [TELEMETRY] ALT: 0ft | SPD: 281kts | HDG: 360° | PITCH: 0.0°
+[08:19:55.152] [LOW] [TELEMETRY] ALT: 0ft | SPD: 310kts | HDG: 360° | PITCH: 0.0°
+[08:19:55.559] [INFO] [COMMANDS] SetHeading: Roll left
+[08:19:56.165] [INFO] [COMMANDS] SetHeading: Roll left
+[08:19:56.165] [LOW] [TELEMETRY] ALT: 0ft | SPD: 334kts | HDG: 360° | PITCH: 0.0°
+[08:19:56.873] [INFO] [COMMANDS] SetHeading: Roll left
+[08:19:57.076] [INFO] [COMMANDS] SetHeading: Roll left
+[08:19:57.178] [LOW] [TELEMETRY] ALT: 0ft | SPD: 354kts | HDG: 360° | PITCH: 0.0°
+[08:19:57.278] [INFO] [COMMANDS] SetHeading: Roll left
+[08:19:57.685] [INFO] [COMMANDS] SetHeading: Roll right
+[08:19:57.887] [INFO] [COMMANDS] SetHeading: Roll right
+[08:19:58.091] [INFO] [COMMANDS] SetHeading: Roll right
+[08:19:58.192] [INFO] [COMMANDS] SetHeading: Roll right
+[08:19:58.192] [LOW] [TELEMETRY] ALT: 0ft | SPD: 370kts | HDG: 360° | PITCH: 0.0°
+[08:19:59.206] [LOW] [TELEMETRY] ALT: 0ft | SPD: 383kts | HDG: 360° | PITCH: 0.0°
+[08:20:00.223] [LOW] [TELEMETRY] ALT: 0ft | SPD: 394kts | HDG: 360° | PITCH: 0.0°
+[08:20:01.238] [LOW] [TELEMETRY] ALT: 0ft | SPD: 402kts | HDG: 360° | PITCH: 0.0°
+[08:20:02.252] [LOW] [TELEMETRY] ALT: 0ft | SPD: 410kts | HDG: 360° | PITCH: 0.0°
+[08:20:03.266] [LOW] [TELEMETRY] ALT: 0ft | SPD: 415kts | HDG: 360° | PITCH: 0.0°
+[08:20:04.282] [LOW] [TELEMETRY] ALT: 0ft | SPD: 420kts | HDG: 360° | PITCH: 0.0°
+[08:20:05.296] [LOW] [TELEMETRY] ALT: 0ft | SPD: 424kts | HDG: 360° | PITCH: 0.0°
+[08:20:06.308] [LOW] [TELEMETRY] ALT: 0ft | SPD: 427kts | HDG: 360° | PITCH: 0.0°
+[08:20:06.612] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[08:20:07.322] [LOW] [TELEMETRY] ALT: 0ft | SPD: 430kts | HDG: 360° | PITCH: 0.0°
+[08:20:08.338] [LOW] [TELEMETRY] ALT: 0ft | SPD: 432kts | HDG: 360° | PITCH: 0.0°
+[08:20:09.354] [LOW] [TELEMETRY] ALT: 0ft | SPD: 434kts | HDG: 360° | PITCH: 0.0°
+[08:20:10.369] [LOW] [TELEMETRY] ALT: 0ft | SPD: 435kts | HDG: 360° | PITCH: 0.0°
+[08:20:11.385] [LOW] [TELEMETRY] ALT: 0ft | SPD: 436kts | HDG: 360° | PITCH: 0.0°
+[08:20:12.397] [LOW] [TELEMETRY] ALT: 0ft | SPD: 437kts | HDG: 360° | PITCH: 0.0°
+[08:20:13.413] [LOW] [TELEMETRY] ALT: 0ft | SPD: 438kts | HDG: 360° | PITCH: 0.0°
+[08:20:14.527] [LOW] [TELEMETRY] ALT: 0ft | SPD: 439kts | HDG: 360° | PITCH: 0.0°
+[08:20:14.932] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:20:15.236] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:20:15.540] [LOW] [TELEMETRY] ALT: 0ft | SPD: 439kts | HDG: 360° | PITCH: -4.0°
+[08:20:15.743] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:15.946] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:16.048] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:16.251] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:16.554] [LOW] [TELEMETRY] ALT: 15ft | SPD: 440kts | HDG: 360° | PITCH: 4.0°
+[08:20:17.164] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:17.367] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:17.570] [LOW] [TELEMETRY] ALT: 56ft | SPD: 440kts | HDG: 360° | PITCH: 8.0°
+[08:20:18.585] [LOW] [TELEMETRY] ALT: 114ft | SPD: 440kts | HDG: 360° | PITCH: 8.0°
+[08:20:19.396] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:19.600] [LOW] [TELEMETRY] ALT: 178ft | SPD: 440kts | HDG: 360° | PITCH: 10.0°
+[08:20:20.209] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:20.617] [LOW] [TELEMETRY] ALT: 258ft | SPD: 441kts | HDG: 360° | PITCH: 12.0°
+[08:20:21.632] [LOW] [TELEMETRY] ALT: 346ft | SPD: 441kts | HDG: 360° | PITCH: 12.0°
+[08:20:21.835] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:22.039] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:22.241] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:22.444] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:22.648] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:22.648] [LOW] [TELEMETRY] ALT: 471ft | SPD: 441kts | HDG: 360° | PITCH: 22.0°
+[08:20:22.851] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:22.953] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:23.156] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:23.360] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:23.562] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:23.663] [LOW] [TELEMETRY] ALT: 676ft | SPD: 441kts | HDG: 360° | PITCH: 32.0°
+[08:20:23.765] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:23.968] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:24.069] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:24.272] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:24.475] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:24.679] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:24.679] [LOW] [TELEMETRY] ALT: 961ft | SPD: 441kts | HDG: 360° | PITCH: 44.0°
+[08:20:24.882] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:25.085] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:25.186] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:25.388] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:25.591] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:25.693] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:25.693] [LOW] [TELEMETRY] ALT: 1291ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[08:20:26.708] [LOW] [TELEMETRY] ALT: 1622ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[08:20:27.724] [LOW] [TELEMETRY] ALT: 1953ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[08:20:28.740] [LOW] [TELEMETRY] ALT: 2284ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[08:20:29.755] [LOW] [TELEMETRY] ALT: 2615ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[08:20:30.769] [LOW] [TELEMETRY] ALT: 2946ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[08:20:31.480] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:31.785] [LOW] [TELEMETRY] ALT: 3277ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[08:20:31.886] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:32.089] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:32.292] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:32.495] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:32.698] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:32.800] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:32.800] [LOW] [TELEMETRY] ALT: 3608ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[08:20:33.003] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:33.206] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:33.612] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:33.815] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:33.815] [LOW] [TELEMETRY] ALT: 3939ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[08:20:34.017] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:34.221] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:34.323] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:34.526] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:34.730] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:34.832] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:20:34.832] [LOW] [TELEMETRY] ALT: 4270ft | SPD: 441kts | HDG: 360° | PITCH: 45.0°
+[08:20:35.439] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:20:35.539] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:20:35.742] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:20:35.844] [LOW] [TELEMETRY] ALT: 4585ft | SPD: 441kts | HDG: 360° | PITCH: 39.0°
+[08:20:36.048] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:36.252] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:36.455] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:36.658] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:36.861] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:36.861] [LOW] [TELEMETRY] ALT: 4872ft | SPD: 441kts | HDG: 360° | PITCH: 39.0°
+[08:20:37.064] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:37.267] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:37.470] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:37.674] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:37.876] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:20:37.877] [LOW] [TELEMETRY] ALT: 5159ft | SPD: 440kts | HDG: 360° | PITCH: 39.0°
+[08:20:38.080] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:20:38.284] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:20:38.386] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:20:38.589] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:38.792] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:38.893] [LOW] [TELEMETRY] ALT: 5436ft | SPD: 410kts | HDG: 360° | PITCH: 39.0°
+[08:20:38.994] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:39.196] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:39.399] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:39.603] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:39.909] [LOW] [TELEMETRY] ALT: 5691ft | SPD: 378kts | HDG: 360° | PITCH: 39.0°
+[08:20:40.921] [LOW] [TELEMETRY] ALT: 5927ft | SPD: 352kts | HDG: 360° | PITCH: 39.0°
+[08:20:41.431] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:41.939] [LOW] [TELEMETRY] ALT: 6148ft | SPD: 331kts | HDG: 360° | PITCH: 39.0°
+[08:20:42.956] [LOW] [TELEMETRY] ALT: 6356ft | SPD: 313kts | HDG: 360° | PITCH: 39.0°
+[08:20:43.972] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:43.972] [LOW] [TELEMETRY] ALT: 6555ft | SPD: 299kts | HDG: 360° | PITCH: 39.0°
+[08:20:44.266] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:44.266] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:44.469] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:44.672] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:44.774] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:44.977] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:45.079] [LOW] [TELEMETRY] ALT: 6745ft | SPD: 287kts | HDG: 360° | PITCH: 39.0°
+[08:20:45.180] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:45.382] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:45.483] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:45.687] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:46.094] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:46.094] [LOW] [TELEMETRY] ALT: 6928ft | SPD: 278kts | HDG: 360° | PITCH: 39.0°
+[08:20:46.196] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:46.400] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:46.602] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:46.806] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:47.009] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:47.111] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:47.111] [LOW] [TELEMETRY] ALT: 7106ft | SPD: 270kts | HDG: 360° | PITCH: 39.0°
+[08:20:47.314] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:47.518] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:47.721] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:47.924] [INFO] [COMMANDS] SetHeading: Roll right
+[08:20:48.127] [LOW] [TELEMETRY] ALT: 7279ft | SPD: 264kts | HDG: 360° | PITCH: 39.0°
+[08:20:48.329] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:48.533] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:48.635] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:48.839] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:49.043] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:49.144] [LOW] [TELEMETRY] ALT: 7449ft | SPD: 259kts | HDG: 360° | PITCH: 39.0°
+[08:20:49.246] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:49.347] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:49.550] [INFO] [COMMANDS] SetHeading: Roll left
+[08:20:50.161] [LOW] [TELEMETRY] ALT: 7615ft | SPD: 254kts | HDG: 360° | PITCH: 39.0°
+[08:20:51.176] [LOW] [TELEMETRY] ALT: 7779ft | SPD: 251kts | HDG: 360° | PITCH: 39.0°
+[08:20:52.188] [LOW] [TELEMETRY] ALT: 7941ft | SPD: 248kts | HDG: 360° | PITCH: 39.0°
+[08:20:53.203] [LOW] [TELEMETRY] ALT: 8102ft | SPD: 246kts | HDG: 360° | PITCH: 39.0°
+[08:20:54.219] [LOW] [TELEMETRY] ALT: 8261ft | SPD: 244kts | HDG: 360° | PITCH: 39.0°
+[08:20:55.236] [LOW] [TELEMETRY] ALT: 8419ft | SPD: 242kts | HDG: 360° | PITCH: 39.0°
+[08:20:56.249] [LOW] [TELEMETRY] ALT: 8576ft | SPD: 241kts | HDG: 360° | PITCH: 39.0°
+[08:20:57.265] [LOW] [TELEMETRY] ALT: 8732ft | SPD: 240kts | HDG: 360° | PITCH: 39.0°
+[08:20:58.279] [LOW] [TELEMETRY] ALT: 8888ft | SPD: 239kts | HDG: 360° | PITCH: 39.0°
+[08:20:59.292] [LOW] [TELEMETRY] ALT: 9043ft | SPD: 239kts | HDG: 360° | PITCH: 39.0°
+[08:21:00.307] [LOW] [TELEMETRY] ALT: 9198ft | SPD: 238kts | HDG: 360° | PITCH: 39.0°
+[08:21:01.320] [LOW] [TELEMETRY] ALT: 9353ft | SPD: 238kts | HDG: 360° | PITCH: 39.0°
+[08:21:02.336] [LOW] [TELEMETRY] ALT: 9507ft | SPD: 237kts | HDG: 360° | PITCH: 39.0°
+[08:21:03.351] [LOW] [TELEMETRY] ALT: 9661ft | SPD: 237kts | HDG: 360° | PITCH: 39.0°
+[08:21:04.366] [LOW] [TELEMETRY] ALT: 9815ft | SPD: 237kts | HDG: 360° | PITCH: 39.0°
+[08:21:05.382] [LOW] [TELEMETRY] ALT: 9969ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:06.399] [LOW] [TELEMETRY] ALT: 10122ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:07.413] [LOW] [TELEMETRY] ALT: 10276ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:08.429] [LOW] [TELEMETRY] ALT: 10429ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:09.445] [LOW] [TELEMETRY] ALT: 10583ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:10.462] [LOW] [TELEMETRY] ALT: 10736ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:11.475] [LOW] [TELEMETRY] ALT: 10889ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:12.488] [LOW] [TELEMETRY] ALT: 11042ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:13.503] [LOW] [TELEMETRY] ALT: 11196ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:14.611] [LOW] [TELEMETRY] ALT: 11349ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:15.625] [LOW] [TELEMETRY] ALT: 11502ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:16.643] [LOW] [TELEMETRY] ALT: 11655ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:17.656] [LOW] [TELEMETRY] ALT: 11808ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:18.672] [LOW] [TELEMETRY] ALT: 11961ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:19.687] [LOW] [TELEMETRY] ALT: 12114ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:20.701] [LOW] [TELEMETRY] ALT: 12268ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:21.715] [LOW] [TELEMETRY] ALT: 12421ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:22.729] [LOW] [TELEMETRY] ALT: 12574ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:23.746] [LOW] [TELEMETRY] ALT: 12727ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:24.759] [LOW] [TELEMETRY] ALT: 12880ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:25.774] [LOW] [TELEMETRY] ALT: 13033ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:26.790] [LOW] [TELEMETRY] ALT: 13186ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:26.993] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:21:27.806] [LOW] [TELEMETRY] ALT: 13339ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:28.820] [LOW] [TELEMETRY] ALT: 13492ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:29.835] [LOW] [TELEMETRY] ALT: 13645ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:30.848] [LOW] [TELEMETRY] ALT: 13798ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:31.863] [LOW] [TELEMETRY] ALT: 13951ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:32.879] [LOW] [TELEMETRY] ALT: 14105ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:33.894] [LOW] [TELEMETRY] ALT: 14258ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:34.905] [LOW] [TELEMETRY] ALT: 14411ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:35.922] [LOW] [TELEMETRY] ALT: 14564ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:36.937] [LOW] [TELEMETRY] ALT: 14717ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:37.951] [LOW] [TELEMETRY] ALT: 14870ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:38.965] [LOW] [TELEMETRY] ALT: 15023ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:39.977] [LOW] [TELEMETRY] ALT: 15176ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:40.992] [LOW] [TELEMETRY] ALT: 15329ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:42.005] [INFO] [COMMANDS] SetHeading: Roll right
+[08:21:42.005] [LOW] [TELEMETRY] ALT: 15482ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:42.209] [INFO] [COMMANDS] SetHeading: Roll right
+[08:21:42.309] [INFO] [COMMANDS] SetHeading: Roll right
+[08:21:42.613] [INFO] [COMMANDS] SetHeading: Roll left
+[08:21:42.815] [INFO] [COMMANDS] SetHeading: Roll left
+[08:21:43.019] [INFO] [COMMANDS] SetHeading: Roll left
+[08:21:43.019] [LOW] [TELEMETRY] ALT: 15635ft | SPD: 236kts | HDG: 360° | PITCH: 39.0°
+[08:21:43.222] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:21:43.324] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:21:43.528] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:21:43.732] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:21:44.035] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:44.035] [LOW] [TELEMETRY] ALT: 15806ft | SPD: 236kts | HDG: 360° | PITCH: 43.0°
+[08:21:44.238] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:44.442] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:44.813] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:44.813] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:45.016] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:45.220] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:45.220] [LOW] [TELEMETRY] ALT: 15951ft | SPD: 236kts | HDG: 360° | PITCH: 31.0°
+[08:21:45.321] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:45.524] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:45.728] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:45.930] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:46.134] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:46.234] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:46.235] [LOW] [TELEMETRY] ALT: 16048ft | SPD: 236kts | HDG: 360° | PITCH: 19.0°
+[08:21:46.437] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:46.641] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:46.845] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:47.048] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:47.252] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:47.252] [LOW] [TELEMETRY] ALT: 16103ft | SPD: 236kts | HDG: 360° | PITCH: 9.0°
+[08:21:47.454] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:47.658] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:47.861] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:48.062] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:48.164] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:48.265] [LOW] [TELEMETRY] ALT: 16118ft | SPD: 236kts | HDG: 360° | PITCH: -1.0°
+[08:21:48.366] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:48.569] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:48.772] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:48.975] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:49.178] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:49.280] [LOW] [TELEMETRY] ALT: 16091ft | SPD: 236kts | HDG: 360° | PITCH: -11.0°
+[08:21:49.380] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:49.581] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:49.785] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:49.987] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:50.190] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:50.291] [LOW] [TELEMETRY] ALT: 16024ft | SPD: 236kts | HDG: 360° | PITCH: -21.0°
+[08:21:50.392] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:50.596] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:50.799] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:51.002] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:51.205] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:51.307] [LOW] [TELEMETRY] ALT: 15918ft | SPD: 236kts | HDG: 360° | PITCH: -31.0°
+[08:21:51.407] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:51.610] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:51.813] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:52.017] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:52.221] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:52.323] [LOW] [TELEMETRY] ALT: 15773ft | SPD: 236kts | HDG: 360° | PITCH: -41.0°
+[08:21:52.424] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:52.627] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:52.831] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:53.035] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:53.236] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:53.338] [LOW] [TELEMETRY] ALT: 15598ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:21:53.439] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:53.744] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:53.947] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:54.048] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:21:54.353] [LOW] [TELEMETRY] ALT: 15421ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:21:55.368] [LOW] [TELEMETRY] ALT: 15244ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:21:56.384] [LOW] [TELEMETRY] ALT: 15068ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:21:57.395] [LOW] [TELEMETRY] ALT: 14891ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:21:58.410] [LOW] [TELEMETRY] ALT: 14714ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:21:59.423] [LOW] [TELEMETRY] ALT: 14538ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:00.437] [LOW] [TELEMETRY] ALT: 14361ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:01.452] [LOW] [TELEMETRY] ALT: 14185ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:02.466] [LOW] [TELEMETRY] ALT: 14008ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:03.484] [LOW] [TELEMETRY] ALT: 13831ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:04.498] [LOW] [TELEMETRY] ALT: 13655ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:05.513] [LOW] [TELEMETRY] ALT: 13478ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:06.529] [LOW] [TELEMETRY] ALT: 13301ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:07.544] [LOW] [TELEMETRY] ALT: 13125ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:08.559] [LOW] [TELEMETRY] ALT: 12948ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:09.573] [LOW] [TELEMETRY] ALT: 12772ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:10.587] [LOW] [TELEMETRY] ALT: 12595ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:11.603] [LOW] [TELEMETRY] ALT: 12418ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:12.616] [LOW] [TELEMETRY] ALT: 12242ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:13.632] [LOW] [TELEMETRY] ALT: 12065ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:14.649] [LOW] [TELEMETRY] ALT: 11888ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:15.738] [LOW] [TELEMETRY] ALT: 11712ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:16.752] [LOW] [TELEMETRY] ALT: 11535ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:17.767] [LOW] [TELEMETRY] ALT: 11359ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:18.782] [LOW] [TELEMETRY] ALT: 11182ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:19.796] [LOW] [TELEMETRY] ALT: 11005ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:20.811] [LOW] [TELEMETRY] ALT: 10829ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:21.825] [LOW] [TELEMETRY] ALT: 10652ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:22.837] [LOW] [TELEMETRY] ALT: 10475ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:23.854] [LOW] [TELEMETRY] ALT: 10299ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:24.868] [LOW] [TELEMETRY] ALT: 10122ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:25.883] [LOW] [TELEMETRY] ALT: 9946ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:26.897] [LOW] [TELEMETRY] ALT: 9769ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:27.910] [LOW] [TELEMETRY] ALT: 9592ft | SPD: 236kts | HDG: 360° | PITCH: -45.0°
+[08:22:28.825] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:22:28.926] [LOW] [TELEMETRY] ALT: 9416ft | SPD: 233kts | HDG: 360° | PITCH: -45.0°
+[08:22:29.129] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:22:29.434] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:22:29.739] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:22:29.943] [LOW] [TELEMETRY] ALT: 9250ft | SPD: 207kts | HDG: 360° | PITCH: -45.0°
+[08:22:30.044] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:22:30.047] [CRITICAL] [CASCADEHANDLER] Violent shaking damaged external sensors!
+[08:22:30.047] [CRITICAL] [ANOMALIES] !! WARNING: CRITICAL TURBULENCE -- sensor noise active !!
+[08:22:30.451] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:22:30.959] [LOW] [TELEMETRY] ALT: 9051ft | SPD: 157kts | HDG: 360° | PITCH: -45.3°
+[08:22:31.974] [LOW] [TELEMETRY] ALT: 8986ft | SPD: 117kts | HDG: 360° | PITCH: -10.2°
+[08:22:32.989] [LOW] [TELEMETRY] ALT: 8965ft | SPD: 84kts | HDG: 360° | PITCH: -10.1°
+[08:22:34.002] [LOW] [TELEMETRY] ALT: 8873ft | SPD: 53kts | HDG: 360° | PITCH: -9.9°
+[08:22:35.016] [LOW] [TELEMETRY] ALT: 8888ft | SPD: 29kts | HDG: 360° | PITCH: -10.2°
+[08:22:36.030] [LOW] [TELEMETRY] ALT: 8876ft | SPD: 11kts | HDG: 360° | PITCH: -10.0°
+[08:22:37.043] [LOW] [TELEMETRY] ALT: 8841ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:22:38.058] [LOW] [TELEMETRY] ALT: 8829ft | SPD: -1kts | HDG: 360° | PITCH: -10.0°
+[08:22:39.072] [LOW] [TELEMETRY] ALT: 8769ft | SPD: 1kts | HDG: 360° | PITCH: -9.9°
+[08:22:40.087] [LOW] [TELEMETRY] ALT: 8822ft | SPD: 0kts | HDG: 360° | PITCH: -10.1°
+[08:22:41.102] [LOW] [TELEMETRY] ALT: 8766ft | SPD: 1kts | HDG: 360° | PITCH: -9.8°
+[08:22:42.116] [LOW] [TELEMETRY] ALT: 8778ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:22:43.131] [LOW] [TELEMETRY] ALT: 8747ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:22:44.145] [LOW] [TELEMETRY] ALT: 8758ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:22:45.270] [LOW] [TELEMETRY] ALT: 8716ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:22:46.283] [LOW] [TELEMETRY] ALT: 8674ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:22:47.296] [LOW] [TELEMETRY] ALT: 8692ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:22:48.309] [LOW] [TELEMETRY] ALT: 8658ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:22:49.324] [LOW] [TELEMETRY] ALT: 8660ft | SPD: -1kts | HDG: 360° | PITCH: -10.0°
+[08:22:50.340] [LOW] [TELEMETRY] ALT: 8640ft | SPD: 0kts | HDG: 360° | PITCH: -10.2°
+[08:22:51.355] [LOW] [TELEMETRY] ALT: 8620ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:22:52.370] [LOW] [TELEMETRY] ALT: 8591ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:22:53.385] [LOW] [TELEMETRY] ALT: 8594ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:22:54.403] [LOW] [TELEMETRY] ALT: 8626ft | SPD: 1kts | HDG: 360° | PITCH: -9.9°
+[08:22:55.419] [LOW] [TELEMETRY] ALT: 8611ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:22:56.433] [LOW] [TELEMETRY] ALT: 8580ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:22:57.448] [LOW] [TELEMETRY] ALT: 8480ft | SPD: -0kts | HDG: 360° | PITCH: -10.0°
+[08:22:58.463] [LOW] [TELEMETRY] ALT: 8470ft | SPD: 0kts | HDG: 360° | PITCH: -10.1°
+[08:22:59.480] [LOW] [TELEMETRY] ALT: 8460ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:23:00.493] [LOW] [TELEMETRY] ALT: 8407ft | SPD: -1kts | HDG: 360° | PITCH: -10.0°
+[08:23:01.507] [LOW] [TELEMETRY] ALT: 8382ft | SPD: 0kts | HDG: 360° | PITCH: -9.9°
+[08:23:02.521] [LOW] [TELEMETRY] ALT: 8375ft | SPD: 0kts | HDG: 360° | PITCH: -9.8°
+[08:23:03.536] [LOW] [TELEMETRY] ALT: 8280ft | SPD: 0kts | HDG: 360° | PITCH: -9.8°
+[08:23:04.549] [LOW] [TELEMETRY] ALT: 8299ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:23:05.563] [LOW] [TELEMETRY] ALT: 8308ft | SPD: 0kts | HDG: 360° | PITCH: -9.9°
+[08:23:06.577] [LOW] [TELEMETRY] ALT: 8291ft | SPD: -0kts | HDG: 360° | PITCH: -10.0°
+[08:23:07.593] [LOW] [TELEMETRY] ALT: 8282ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:23:08.609] [LOW] [TELEMETRY] ALT: 8227ft | SPD: -1kts | HDG: 360° | PITCH: -10.0°
+[08:23:09.625] [LOW] [TELEMETRY] ALT: 8182ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:23:10.638] [LOW] [TELEMETRY] ALT: 8140ft | SPD: -0kts | HDG: 360° | PITCH: -10.1°
+[08:23:11.654] [LOW] [TELEMETRY] ALT: 8138ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:23:12.467] [INFO] [COMMANDS] SetHeading: Roll right
+[08:23:12.670] [LOW] [TELEMETRY] ALT: 8048ft | SPD: -0kts | HDG: 360° | PITCH: -10.0°
+[08:23:12.974] [INFO] [COMMANDS] SetHeading: Roll right
+[08:23:13.685] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:23:13.685] [LOW] [TELEMETRY] ALT: 8051ft | SPD: -1kts | HDG: 360° | PITCH: -10.0°
+[08:23:13.990] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:23:14.395] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:14.700] [LOW] [TELEMETRY] ALT: 8032ft | SPD: -0kts | HDG: 360° | PITCH: -10.1°
+[08:23:15.005] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:15.213] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:15.591] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:15.591] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:15.795] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:15.896] [LOW] [TELEMETRY] ALT: 8000ft | SPD: 1kts | HDG: 360° | PITCH: -9.9°
+[08:23:15.998] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:16.202] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:16.405] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:16.608] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:16.810] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:16.911] [LOW] [TELEMETRY] ALT: 7910ft | SPD: -0kts | HDG: 360° | PITCH: -9.9°
+[08:23:17.925] [LOW] [TELEMETRY] ALT: 7859ft | SPD: -0kts | HDG: 360° | PITCH: -10.1°
+[08:23:18.736] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:18.940] [LOW] [TELEMETRY] ALT: 7801ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:23:19.041] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:19.244] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:19.447] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:19.650] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:19.852] [INFO] [COMMANDS] SetHeading: Roll left
+[08:23:19.953] [LOW] [TELEMETRY] ALT: 7746ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:23:20.969] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:23:20.969] [LOW] [TELEMETRY] ALT: 7670ft | SPD: 0kts | HDG: 360° | PITCH: -10.0°
+[08:23:21.171] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:23:21.375] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:23:21.578] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:23:21.680] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:23:21.882] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:23:21.985] [LOW] [TELEMETRY] ALT: 7672ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:23:22.086] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[08:23:23.000] [LOW] [TELEMETRY] ALT: 7613ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:23:24.012] [LOW] [TELEMETRY] ALT: 7550ft | SPD: 1kts | HDG: 360° | PITCH: -9.8°
+[08:23:25.025] [LOW] [TELEMETRY] ALT: 7509ft | SPD: 1kts | HDG: 360° | PITCH: -9.9°
+[08:23:25.632] [INFO] [COMMANDS] GoAround: Abort current phase / go around
+[08:23:25.937] [INFO] [COMMANDS] GoAround: Abort current phase / go around
+[08:23:26.039] [LOW] [TELEMETRY] ALT: 7472ft | SPD: 0kts | HDG: 360° | PITCH: -10.2°
+[08:23:26.141] [INFO] [COMMANDS] GoAround: Abort current phase / go around
+[08:23:26.344] [INFO] [COMMANDS] GoAround: Abort current phase / go around
+[08:23:26.547] [INFO] [COMMANDS] GoAround: Abort current phase / go around
+[08:23:26.751] [INFO] [COMMANDS] GoAround: Abort current phase / go around
+[08:23:26.955] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:27.056] [LOW] [TELEMETRY] ALT: 7445ft | SPD: -1kts | HDG: 360° | PITCH: -10.2°
+[08:23:27.564] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:23:27.968] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:23:28.070] [LOW] [TELEMETRY] ALT: 7450ft | SPD: 0kts | HDG: 360° | PITCH: -9.8°
+[08:23:28.475] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:23:28.677] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:23:29.083] [LOW] [TELEMETRY] ALT: 7399ft | SPD: 20kts | HDG: 360° | PITCH: -9.9°
+[08:23:29.793] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:23:29.996] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:23:30.098] [LOW] [TELEMETRY] ALT: 7386ft | SPD: 47kts | HDG: 360° | PITCH: -9.8°
+[08:23:30.199] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:23:30.402] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:23:30.705] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:23:30.807] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:23:31.010] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:23:31.112] [LOW] [TELEMETRY] ALT: 7321ft | SPD: 106kts | HDG: 360° | PITCH: -10.1°
+[08:23:32.127] [LOW] [TELEMETRY] ALT: 7281ft | SPD: 168kts | HDG: 360° | PITCH: -10.6°
+[08:23:32.229] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:32.534] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:32.737] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:32.940] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:33.144] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:33.144] [LOW] [TELEMETRY] ALT: 7281ft | SPD: 190kts | HDG: 360° | PITCH: -10.1°
+[08:23:33.447] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:33.650] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:33.854] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:34.057] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:34.159] [LOW] [TELEMETRY] ALT: 7247ft | SPD: 166kts | HDG: 360° | PITCH: -9.6°
+[08:23:34.260] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:34.463] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:34.565] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:34.769] [INFO] [COMMANDS] GoAround: Abort current phase / go around
+[08:23:34.971] [INFO] [COMMANDS] GoAround: Abort current phase / go around
+[08:23:34.971] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:35.175] [INFO] [COMMANDS] GoAround: Abort current phase / go around
+[08:23:35.175] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:35.175] [LOW] [TELEMETRY] ALT: 7221ft | SPD: 119kts | HDG: 360° | PITCH: -10.0°
+[08:23:35.480] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:35.581] [INFO] [COMMANDS] GoAround: Abort current phase / go around
+[08:23:36.190] [LOW] [TELEMETRY] ALT: 7206ft | SPD: 83kts | HDG: 360° | PITCH: -9.8°
+[08:23:36.393] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:36.596] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:36.799] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:37.102] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:37.204] [LOW] [TELEMETRY] ALT: 7133ft | SPD: 55kts | HDG: 360° | PITCH: -10.1°
+[08:23:37.305] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:37.610] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:37.914] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:38.117] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:38.218] [LOW] [TELEMETRY] ALT: 7051ft | SPD: 32kts | HDG: 360° | PITCH: -10.1°
+[08:23:38.421] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:38.625] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:38.930] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:39.134] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[08:23:39.235] [LOW] [TELEMETRY] ALT: 7010ft | SPD: 9kts | HDG: 360° | PITCH: -10.2°
+[08:23:40.250] [LOW] [TELEMETRY] ALT: 6991ft | SPD: 1kts | HDG: 360° | PITCH: -9.8°
+[08:23:41.265] [LOW] [TELEMETRY] ALT: 7010ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:23:42.280] [LOW] [TELEMETRY] ALT: 6973ft | SPD: -1kts | HDG: 360° | PITCH: -10.2°
+[08:23:43.295] [LOW] [TELEMETRY] ALT: 6988ft | SPD: -1kts | HDG: 360° | PITCH: -10.0°
+[08:23:44.310] [LOW] [TELEMETRY] ALT: 6903ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:23:45.325] [LOW] [TELEMETRY] ALT: 6910ft | SPD: -0kts | HDG: 360° | PITCH: -10.0°
+[08:23:46.460] [LOW] [TELEMETRY] ALT: 6821ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:23:47.473] [LOW] [TELEMETRY] ALT: 6763ft | SPD: 0kts | HDG: 360° | PITCH: -10.1°
+[08:23:48.486] [LOW] [TELEMETRY] ALT: 6761ft | SPD: -0kts | HDG: 360° | PITCH: -9.9°
+[08:23:49.501] [LOW] [TELEMETRY] ALT: 6755ft | SPD: 0kts | HDG: 360° | PITCH: -10.2°
+[08:23:50.516] [LOW] [TELEMETRY] ALT: 6703ft | SPD: 0kts | HDG: 360° | PITCH: -10.1°
+[08:23:51.533] [LOW] [TELEMETRY] ALT: 6751ft | SPD: 0kts | HDG: 360° | PITCH: -10.1°
+[08:23:52.545] [LOW] [TELEMETRY] ALT: 6730ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:23:53.560] [LOW] [TELEMETRY] ALT: 6695ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:23:54.577] [LOW] [TELEMETRY] ALT: 6642ft | SPD: 0kts | HDG: 360° | PITCH: -10.0°
+[08:23:55.593] [LOW] [TELEMETRY] ALT: 6617ft | SPD: 1kts | HDG: 360° | PITCH: -9.9°
+[08:23:56.608] [LOW] [TELEMETRY] ALT: 6581ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:23:57.622] [LOW] [TELEMETRY] ALT: 6562ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:23:58.637] [LOW] [TELEMETRY] ALT: 6529ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:23:59.652] [LOW] [TELEMETRY] ALT: 6507ft | SPD: -1kts | HDG: 360° | PITCH: -10.0°
+[08:24:00.665] [LOW] [TELEMETRY] ALT: 6494ft | SPD: -0kts | HDG: 360° | PITCH: -10.1°
+[08:24:01.682] [LOW] [TELEMETRY] ALT: 6509ft | SPD: 0kts | HDG: 360° | PITCH: -10.0°
+[08:24:02.697] [LOW] [TELEMETRY] ALT: 6499ft | SPD: -0kts | HDG: 360° | PITCH: -9.9°
+[08:24:03.713] [LOW] [TELEMETRY] ALT: 6420ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:24:04.727] [LOW] [TELEMETRY] ALT: 6395ft | SPD: 1kts | HDG: 360° | PITCH: -9.9°
+[08:24:05.737] [LOW] [TELEMETRY] ALT: 6390ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:24:06.750] [LOW] [TELEMETRY] ALT: 6348ft | SPD: 1kts | HDG: 360° | PITCH: -10.2°
+[08:24:07.765] [LOW] [TELEMETRY] ALT: 6354ft | SPD: 0kts | HDG: 360° | PITCH: -10.0°
+[08:24:08.780] [LOW] [TELEMETRY] ALT: 6353ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:24:09.796] [LOW] [TELEMETRY] ALT: 6323ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:24:10.812] [LOW] [TELEMETRY] ALT: 6337ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:24:11.828] [LOW] [TELEMETRY] ALT: 6322ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:24:12.844] [LOW] [TELEMETRY] ALT: 6361ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:24:13.856] [LOW] [TELEMETRY] ALT: 6355ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:24:14.873] [LOW] [TELEMETRY] ALT: 6306ft | SPD: -0kts | HDG: 360° | PITCH: -10.0°
+[08:24:16.006] [LOW] [TELEMETRY] ALT: 6252ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:24:17.022] [LOW] [TELEMETRY] ALT: 6249ft | SPD: 1kts | HDG: 360° | PITCH: -10.2°
+[08:24:18.036] [LOW] [TELEMETRY] ALT: 6194ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:24:19.051] [LOW] [TELEMETRY] ALT: 6120ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:24:20.068] [LOW] [TELEMETRY] ALT: 6086ft | SPD: 0kts | HDG: 360° | PITCH: -9.9°
+[08:24:21.082] [LOW] [TELEMETRY] ALT: 6064ft | SPD: 1kts | HDG: 360° | PITCH: -10.2°
+[08:24:22.096] [LOW] [TELEMETRY] ALT: 6026ft | SPD: 0kts | HDG: 360° | PITCH: -10.1°
+[08:24:23.112] [LOW] [TELEMETRY] ALT: 6032ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:24:23.214] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:23.519] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:23.721] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:23.924] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:24.126] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:24.126] [LOW] [TELEMETRY] ALT: 5988ft | SPD: 0kts | HDG: 360° | PITCH: -10.1°
+[08:24:24.329] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:24.531] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:24.735] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:24.939] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:25.143] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:25.143] [LOW] [TELEMETRY] ALT: 5955ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:24:25.345] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:25.548] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:25.751] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:26.158] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:26.158] [LOW] [TELEMETRY] ALT: 5907ft | SPD: 0kts | HDG: 360° | PITCH: -10.2°
+[08:24:26.462] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:26.564] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:26.868] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:27.072] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:27.173] [LOW] [TELEMETRY] ALT: 5916ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:24:27.275] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:27.478] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:27.580] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:27.783] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:27.986] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:28.189] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:28.189] [LOW] [TELEMETRY] ALT: 5958ft | SPD: -1kts | HDG: 360° | PITCH: -10.2°
+[08:24:28.290] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:28.493] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:28.595] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:28.797] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:28.898] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:29.100] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:29.202] [LOW] [TELEMETRY] ALT: 5914ft | SPD: -0kts | HDG: 360° | PITCH: -9.8°
+[08:24:29.303] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:29.506] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:29.607] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:29.809] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:29.910] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:30.113] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:30.215] [LOW] [TELEMETRY] ALT: 5863ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:24:30.316] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:30.519] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:30.621] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:30.926] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:31.128] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:31.230] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:31.230] [LOW] [TELEMETRY] ALT: 5808ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:24:31.433] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:31.636] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:31.840] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:32.042] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:32.144] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:32.246] [LOW] [TELEMETRY] ALT: 5805ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:24:32.347] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:32.551] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:32.652] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:32.957] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:33.160] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:33.262] [LOW] [TELEMETRY] ALT: 5795ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:24:33.363] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:33.566] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:33.769] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:33.871] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:34.074] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:34.278] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:34.278] [LOW] [TELEMETRY] ALT: 5801ft | SPD: -0kts | HDG: 360° | PITCH: -10.1°
+[08:24:34.379] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:34.582] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:34.683] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:34.887] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:35.091] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:35.295] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:35.295] [LOW] [TELEMETRY] ALT: 5763ft | SPD: -1kts | HDG: 360° | PITCH: -10.0°
+[08:24:35.396] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:35.599] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:35.701] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:36.007] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:36.108] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:36.311] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:36.311] [LOW] [TELEMETRY] ALT: 5781ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:24:36.512] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:36.715] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:36.816] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:37.121] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:37.222] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:37.323] [LOW] [TELEMETRY] ALT: 5707ft | SPD: -0kts | HDG: 360° | PITCH: -10.2°
+[08:24:37.526] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:37.628] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:37.830] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:37.931] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:38.134] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:38.236] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:38.337] [LOW] [TELEMETRY] ALT: 5659ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:24:38.439] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:38.642] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:38.845] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:38.947] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:39.250] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:39.352] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:39.352] [LOW] [TELEMETRY] ALT: 5633ft | SPD: -0kts | HDG: 360° | PITCH: -10.0°
+[08:24:39.555] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:24:39.757] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:40.062] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:40.266] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:40.368] [LOW] [TELEMETRY] ALT: 5608ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:24:40.470] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:40.672] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:40.876] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:41.079] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:41.180] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:24:41.383] [LOW] [TELEMETRY] ALT: 5572ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:24:42.396] [LOW] [TELEMETRY] ALT: 5517ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:24:43.408] [LOW] [TELEMETRY] ALT: 5500ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:24:44.425] [LOW] [TELEMETRY] ALT: 5482ft | SPD: -1kts | HDG: 360° | PITCH: -10.0°
+[08:24:45.338] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:45.440] [LOW] [TELEMETRY] ALT: 5399ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:24:45.541] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:45.643] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:45.846] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:46.052] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:46.348] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:46.348] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:46.552] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:46.552] [LOW] [TELEMETRY] ALT: 5406ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:24:46.754] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:46.957] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:47.059] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:47.261] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:47.464] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:47.566] [LOW] [TELEMETRY] ALT: 5335ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:24:47.667] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:47.870] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:48.073] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:48.175] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:48.378] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:48.581] [LOW] [TELEMETRY] ALT: 5312ft | SPD: -0kts | HDG: 360° | PITCH: -10.0°
+[08:24:48.682] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:48.886] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:48.987] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:49.189] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:49.390] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:49.593] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:49.593] [LOW] [TELEMETRY] ALT: 5241ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:24:49.694] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:49.898] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:50.101] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:50.304] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:50.507] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:50.608] [LOW] [TELEMETRY] ALT: 5277ft | SPD: 0kts | HDG: 360° | PITCH: -9.9°
+[08:24:50.710] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:50.812] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:51.016] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:51.218] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:51.422] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:51.624] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:51.624] [LOW] [TELEMETRY] ALT: 5256ft | SPD: 1kts | HDG: 360° | PITCH: -10.0°
+[08:24:51.826] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:52.030] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:52.232] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:52.434] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:52.638] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:52.638] [LOW] [TELEMETRY] ALT: 5228ft | SPD: 1kts | HDG: 360° | PITCH: -10.2°
+[08:24:52.739] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:52.942] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:53.146] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:53.349] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:53.552] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:53.654] [LOW] [TELEMETRY] ALT: 5190ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:24:53.755] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:53.958] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:54.160] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:54.363] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:54.668] [LOW] [TELEMETRY] ALT: 5161ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:24:54.770] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:54.973] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:55.175] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:55.377] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:55.478] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:55.682] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:55.682] [LOW] [TELEMETRY] ALT: 5100ft | SPD: 1kts | HDG: 360° | PITCH: -9.9°
+[08:24:55.886] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:56.088] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:56.291] [INFO] [COMMANDS] SetHeading: Roll left
+[08:24:56.697] [LOW] [TELEMETRY] ALT: 5111ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:24:57.305] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:57.712] [LOW] [TELEMETRY] ALT: 5024ft | SPD: 1kts | HDG: 360° | PITCH: -10.2°
+[08:24:57.812] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:58.219] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:58.321] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:58.728] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:58.729] [LOW] [TELEMETRY] ALT: 4974ft | SPD: 0kts | HDG: 360° | PITCH: -10.1°
+[08:24:58.931] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:59.133] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:59.336] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:59.539] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:59.743] [INFO] [COMMANDS] SetHeading: Roll right
+[08:24:59.743] [LOW] [TELEMETRY] ALT: 4939ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:24:59.945] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:00.148] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:00.351] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:00.554] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:00.656] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:00.758] [LOW] [TELEMETRY] ALT: 4904ft | SPD: 1kts | HDG: 360° | PITCH: -9.9°
+[08:25:00.859] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:01.062] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:01.264] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:01.467] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:01.669] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:01.771] [LOW] [TELEMETRY] ALT: 4940ft | SPD: 1kts | HDG: 360° | PITCH: -9.9°
+[08:25:01.871] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:02.784] [LOW] [TELEMETRY] ALT: 4921ft | SPD: 1kts | HDG: 360° | PITCH: -9.8°
+[08:25:03.799] [LOW] [TELEMETRY] ALT: 4893ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:25:04.814] [LOW] [TELEMETRY] ALT: 4844ft | SPD: -1kts | HDG: 360° | PITCH: -9.9°
+[08:25:05.828] [LOW] [TELEMETRY] ALT: 4768ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:25:06.842] [LOW] [TELEMETRY] ALT: 4721ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:25:07.857] [LOW] [TELEMETRY] ALT: 4723ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:25:08.872] [LOW] [TELEMETRY] ALT: 4719ft | SPD: -1kts | HDG: 360° | PITCH: -10.0°
+[08:25:09.886] [LOW] [TELEMETRY] ALT: 4755ft | SPD: 1kts | HDG: 360° | PITCH: -10.2°
+[08:25:10.901] [LOW] [TELEMETRY] ALT: 4719ft | SPD: 1kts | HDG: 360° | PITCH: -9.9°
+[08:25:11.915] [LOW] [TELEMETRY] ALT: 4708ft | SPD: 1kts | HDG: 360° | PITCH: -9.9°
+[08:25:12.219] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:12.421] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:12.625] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:12.725] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:12.929] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:12.929] [LOW] [TELEMETRY] ALT: 4733ft | SPD: 1kts | HDG: 360° | PITCH: -10.2°
+[08:25:13.132] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:13.234] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:13.436] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:13.538] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:13.741] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:13.944] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:13.944] [LOW] [TELEMETRY] ALT: 4720ft | SPD: -0kts | HDG: 360° | PITCH: -10.1°
+[08:25:14.147] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:14.349] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:14.450] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:14.654] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:14.857] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:14.958] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:14.958] [LOW] [TELEMETRY] ALT: 4685ft | SPD: 1kts | HDG: 360° | PITCH: -10.2°
+[08:25:15.161] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:15.362] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:15.566] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:15.667] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:15.870] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:15.973] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:15.973] [LOW] [TELEMETRY] ALT: 4610ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:25:16.175] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:16.567] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:16.567] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:16.668] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:16.872] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:17.075] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:17.075] [LOW] [TELEMETRY] ALT: 4595ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:25:17.278] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:17.380] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:17.583] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:17.785] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:17.987] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:18.089] [LOW] [TELEMETRY] ALT: 4547ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:25:18.190] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:18.393] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:18.596] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:18.800] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:19.004] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:19.104] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:19.105] [LOW] [TELEMETRY] ALT: 4521ft | SPD: 1kts | HDG: 360° | PITCH: -9.8°
+[08:25:19.308] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:19.510] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:19.714] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:19.917] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:20.120] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:20.120] [LOW] [TELEMETRY] ALT: 4527ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:25:20.322] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:20.526] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:20.729] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:20.830] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:21.034] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:21.135] [LOW] [TELEMETRY] ALT: 4570ft | SPD: 1kts | HDG: 360° | PITCH: -10.2°
+[08:25:21.236] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:21.337] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:21.641] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:21.844] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:21.946] [INFO] [COMMANDS] SetHeading: Roll right
+[08:25:22.149] [INFO] [COMMANDS] SetHeading: Roll right
+[08:25:22.149] [LOW] [TELEMETRY] ALT: 4508ft | SPD: 1kts | HDG: 360° | PITCH: -9.8°
+[08:25:22.352] [INFO] [COMMANDS] SetHeading: Roll right
+[08:25:22.555] [INFO] [COMMANDS] SetHeading: Roll right
+[08:25:22.656] [INFO] [COMMANDS] SetHeading: Roll right
+[08:25:22.960] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:23.164] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:23.164] [LOW] [TELEMETRY] ALT: 4464ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:25:23.265] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:23.468] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:23.670] [INFO] [COMMANDS] SetHeading: Roll left
+[08:25:23.873] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:24.076] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:24.178] [LOW] [TELEMETRY] ALT: 4442ft | SPD: -0kts | HDG: 360° | PITCH: -10.0°
+[08:25:24.279] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:24.380] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:24.584] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:24.785] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:24.988] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:25.189] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:25.189] [LOW] [TELEMETRY] ALT: 4421ft | SPD: -1kts | HDG: 360° | PITCH: -10.0°
+[08:25:25.393] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:25.596] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:25.799] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:26.003] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:26.206] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:26.206] [LOW] [TELEMETRY] ALT: 4461ft | SPD: -1kts | HDG: 360° | PITCH: -10.1°
+[08:25:26.613] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:26.817] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:26.918] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:27.121] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:27.223] [LOW] [TELEMETRY] ALT: 4414ft | SPD: -1kts | HDG: 360° | PITCH: -9.8°
+[08:25:27.325] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:27.528] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:27.630] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:27.833] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:28.036] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:28.239] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:28.239] [LOW] [TELEMETRY] ALT: 4426ft | SPD: 0kts | HDG: 360° | PITCH: -10.1°
+[08:25:28.340] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:25:28.440] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:28.642] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:28.846] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:29.050] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:29.151] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:29.253] [LOW] [TELEMETRY] ALT: 4386ft | SPD: 1kts | HDG: 360° | PITCH: -10.1°
+[08:25:29.354] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:25:29.354] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:29.557] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:29.761] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:29.862] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:25:29.963] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:30.065] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:30.166] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:25:30.268] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:30.268] [LOW] [TELEMETRY] ALT: 4358ft | SPD: 9kts | HDG: 360° | PITCH: -9.8°
+[08:25:30.369] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:25:30.471] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:30.572] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:25:30.674] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:30.776] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:25:30.878] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:30.979] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:31.081] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:25:31.181] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:31.283] [LOW] [TELEMETRY] ALT: 4322ft | SPD: 58kts | HDG: 360° | PITCH: -10.1°
+[08:25:31.384] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:25:31.384] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:31.587] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:31.587] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[08:25:31.789] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:32.196] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:32.297] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:32.298] [LOW] [TELEMETRY] ALT: 4312ft | SPD: 126kts | HDG: 360° | PITCH: -9.9°
+[08:25:32.501] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:32.705] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:32.907] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:33.111] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:33.313] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:33.313] [LOW] [TELEMETRY] ALT: 4226ft | SPD: 182kts | HDG: 360° | PITCH: -16.0°
+[08:25:33.516] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:33.719] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:33.923] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:34.125] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:34.226] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:34.328] [LOW] [TELEMETRY] ALT: 4160ft | SPD: 231kts | HDG: 360° | PITCH: -18.4°
+[08:25:34.430] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:34.633] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:34.835] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:35.039] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:35.139] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:35.343] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:35.343] [LOW] [TELEMETRY] ALT: 4081ft | SPD: 271kts | HDG: 360° | PITCH: -6.8°
+[08:25:35.546] [INFO] [COMMANDS] SetPitch: Pitch up
+[08:25:35.648] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:35.849] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:36.051] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:36.254] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:36.356] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:36.356] [LOW] [TELEMETRY] ALT: 4008ft | SPD: 307kts | HDG: 360° | PITCH: -15.3°
+[08:25:36.560] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:36.763] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:36.966] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:37.169] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:37.371] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:37.371] [LOW] [TELEMETRY] ALT: 3915ft | SPD: 333kts | HDG: 360° | PITCH: -25.7°
+[08:25:37.575] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:37.676] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:37.880] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:38.083] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:38.284] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:38.386] [LOW] [TELEMETRY] ALT: 3740ft | SPD: 352kts | HDG: 360° | PITCH: -35.6°
+[08:25:38.486] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:38.689] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:38.892] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:39.095] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:39.299] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:39.400] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:39.400] [LOW] [TELEMETRY] ALT: 3458ft | SPD: 366kts | HDG: 360° | PITCH: -45.1°
+[08:25:39.603] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:39.807] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:40.009] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:40.212] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:40.414] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:40.414] [LOW] [TELEMETRY] ALT: 3166ft | SPD: 378kts | HDG: 360° | PITCH: -44.8°
+[08:25:40.617] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:40.820] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:41.023] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:41.225] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:41.429] [LOW] [TELEMETRY] ALT: 2853ft | SPD: 392kts | HDG: 360° | PITCH: -45.2°
+[08:25:41.530] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:41.734] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:41.937] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:42.038] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:42.241] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:42.443] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:42.443] [LOW] [TELEMETRY] ALT: 2596ft | SPD: 403kts | HDG: 360° | PITCH: -45.0°
+[08:25:42.645] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:42.848] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:43.050] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:43.254] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:43.456] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:43.456] [LOW] [TELEMETRY] ALT: 2381ft | SPD: 406kts | HDG: 360° | PITCH: -44.9°
+[08:25:43.659] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:43.862] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:44.065] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:44.268] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:44.472] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:44.472] [LOW] [TELEMETRY] ALT: 2110ft | SPD: 411kts | HDG: 360° | PITCH: -44.8°
+[08:25:44.674] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:44.878] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:45.082] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:45.286] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:45.489] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:45.489] [LOW] [TELEMETRY] ALT: 1754ft | SPD: 413kts | HDG: 360° | PITCH: -45.2°
+[08:25:45.690] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:45.792] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:45.996] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:46.199] [INFO] [COMMANDS] SetPitch: Pitch down
+[08:25:46.509] [LOW] [TELEMETRY] ALT: 1402ft | SPD: 415kts | HDG: 360° | PITCH: -45.4°
+[08:25:47.654] [LOW] [TELEMETRY] ALT: 1092ft | SPD: 420kts | HDG: 360° | PITCH: -45.2°
+[08:25:48.669] [LOW] [TELEMETRY] ALT: 785ft | SPD: 423kts | HDG: 360° | PITCH: -44.8°
+[08:25:49.683] [LOW] [TELEMETRY] ALT: 480ft | SPD: 428kts | HDG: 360° | PITCH: -44.6°
+[08:25:50.698] [LOW] [TELEMETRY] ALT: 106ft | SPD: 431kts | HDG: 360° | PITCH: -44.6°
+[08:25:51.003] [HIGH] [SYSTEMS] IMPACT WITH TERRAIN! CATASTROPHIC HULL FAILURE!
+[08:25:51.005] [CRITICAL] [DAMAGEMODEL] GAME OVER: Fatal impact with terrain.

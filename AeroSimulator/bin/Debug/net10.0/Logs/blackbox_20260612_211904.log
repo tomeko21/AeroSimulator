@@ -1,0 +1,184 @@
+================================================================================
+                  BLACKBOX FLIGHT DATA RECORDER DUMP
+                  TIMESTAMP: 6/12/2026 9:19:04 PM
+================================================================================
+[21:18:34.735] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[21:18:35.748] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[21:18:36.763] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[21:18:37.474] [INFO] [COMMANDS] SetPitch: Pitch up
+[21:18:37.777] [LOW] [TELEMETRY] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[21:18:38.285] [INFO] [COMMANDS] SetPitch: Pitch up
+[21:18:38.489] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:38.692] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:38.793] [LOW] [TELEMETRY] ALT: 0ft | SPD: 6kts | HDG: 360° | PITCH: 0.0°
+[21:18:38.894] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:39.096] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:39.198] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:39.401] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:39.604] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:39.807] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:39.807] [LOW] [TELEMETRY] ALT: 0ft | SPD: 57kts | HDG: 360° | PITCH: 0.0°
+[21:18:40.010] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:40.214] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:40.317] [INFO] [AIRCRAFT] State transitioned from [GROUND] to [TAXI]
+[21:18:40.318] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[21:18:40.417] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:40.619] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:40.822] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:40.823] [LOW] [TELEMETRY] ALT: 0ft | SPD: 72kts | HDG: 360° | PITCH: 0.0°
+[21:18:41.026] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:41.128] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:41.332] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:41.434] [INFO] [AIRCRAFT] State transitioned from [TAXI] to [TAKEOFF]
+[21:18:41.434] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[21:18:41.535] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:41.737] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:41.840] [LOW] [TELEMETRY] ALT: 7ft | SPD: 165kts | HDG: 360° | PITCH: 7.5°
+[21:18:41.941] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:42.042] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[21:18:42.143] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:42.345] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:42.548] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:42.750] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:42.852] [LOW] [TELEMETRY] ALT: 84ft | SPD: 251kts | HDG: 360° | PITCH: 7.5°
+[21:18:42.954] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:43.055] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:43.258] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:43.460] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:43.664] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:43.766] [CRITICAL] [AIRCRAFT] MAYDAY: Emergency state declared.
+[21:18:43.767] [CRITICAL] [ANOMALIES] MAYDAY, MAYDAY, MAYDAY! Emergency state declared.
+[21:18:43.767] [INFO] [AIRCRAFT] State transitioned from [TAKEOFF] to [EMERGENCY]
+[21:18:43.767] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:43.868] [LOW] [TELEMETRY] ALT: 160ft | SPD: 317kts | HDG: 360° | PITCH: 7.5°
+[21:18:43.970] [CRITICAL] [ANOMALIES] CRITICAL: FLIGHT ENVELOPE COMPROMISED. MANUAL CONTROL ONLY.
+[21:18:43.970] [INFO] [AIRCRAFT] State transitioned from [EMERGENCY] to [CRITICAL]
+[21:18:43.970] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:43.970] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:44.070] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:44.071] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:44.273] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:44.273] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:44.577] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:44.577] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:44.781] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:44.883] [LOW] [TELEMETRY] ALT: 201ft | SPD: 340kts | HDG: 360° | PITCH: 7.5°
+[21:18:44.983] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:45.288] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:45.593] [INFO] [COMMANDS] SetHeading: Roll right
+[21:18:45.694] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:45.897] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[21:18:45.897] [LOW] [TELEMETRY] ALT: 245ft | SPD: 357kts | HDG: 360° | PITCH: 7.5°
+[21:18:46.099] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[21:18:46.099] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:46.303] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:46.404] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:46.607] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:46.607] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:46.811] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:46.811] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:46.912] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:46.913] [LOW] [TELEMETRY] ALT: 291ft | SPD: 370kts | HDG: 360° | PITCH: 7.5°
+[21:18:47.014] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:47.115] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:47.216] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:47.216] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:47.418] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:47.418] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:47.622] [INFO] [COMMANDS] Gear: Emergency gear extension
+[21:18:47.723] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:47.825] [INFO] [COMMANDS] Gear: Emergency gear extension
+[21:18:47.926] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:47.926] [LOW] [TELEMETRY] ALT: 338ft | SPD: 383kts | HDG: 360° | PITCH: 7.5°
+[21:18:48.129] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:48.332] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:48.535] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[21:18:48.535] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:48.637] [INFO] [COMMANDS] TakeOff: Advance flight phase
+[21:18:48.839] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:48.941] [LOW] [TELEMETRY] ALT: 386ft | SPD: 394kts | HDG: 360° | PITCH: 7.5°
+[21:18:49.043] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:49.348] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:49.551] [INFO] [COMMANDS] Hydraulics: Toggle hydraulics
+[21:18:49.653] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:49.755] [INFO] [COMMANDS] Hydraulics: Toggle hydraulics
+[21:18:49.856] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:49.956] [INFO] [COMMANDS] Gear: Emergency gear extension
+[21:18:49.956] [LOW] [TELEMETRY] ALT: 436ft | SPD: 403kts | HDG: 360° | PITCH: 7.5°
+[21:18:50.057] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:50.159] [INFO] [COMMANDS] Gear: Emergency gear extension
+[21:18:50.362] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:50.362] [INFO] [COMMANDS] Gear: Emergency gear extension
+[21:18:50.666] [INFO] [COMMANDS] Hydraulics: Toggle hydraulics
+[21:18:50.970] [LOW] [TELEMETRY] ALT: 487ft | SPD: 410kts | HDG: 360° | PITCH: 7.5°
+[21:18:51.173] [INFO] [COMMANDS] Hydraulics: Toggle hydraulics
+[21:18:51.479] [INFO] [COMMANDS] Hydraulics: Toggle hydraulics
+[21:18:51.783] [INFO] [COMMANDS] Hydraulics: Toggle hydraulics
+[21:18:51.984] [INFO] [COMMANDS] Gear: Emergency gear extension
+[21:18:51.984] [LOW] [TELEMETRY] ALT: 539ft | SPD: 416kts | HDG: 360° | PITCH: 7.5°
+[21:18:52.287] [INFO] [COMMANDS] Hydraulics: Toggle hydraulics
+[21:18:52.489] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:52.793] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:52.997] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:52.997] [LOW] [TELEMETRY] ALT: 591ft | SPD: 420kts | HDG: 360° | PITCH: 7.5°
+[21:18:53.199] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[21:18:53.504] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:54.013] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:54.013] [LOW] [TELEMETRY] ALT: 644ft | SPD: 421kts | HDG: 360° | PITCH: 7.5°
+[21:18:54.217] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[21:18:54.420] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[21:18:54.623] [INFO] [COMMANDS] SetThrottle: Throttle decreased
+[21:18:54.927] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:55.029] [LOW] [TELEMETRY] ALT: 695ft | SPD: 407kts | HDG: 360° | PITCH: 7.5°
+[21:18:55.130] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:55.333] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:55.434] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:55.637] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:55.840] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:56.043] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:56.043] [LOW] [TELEMETRY] ALT: 747ft | SPD: 411kts | HDG: 360° | PITCH: 7.5°
+[21:18:56.246] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:56.449] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:56.449] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:56.652] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:56.854] [INFO] [COMMANDS] EmergencyDeclare: Emergency declared
+[21:18:57.057] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:57.057] [LOW] [TELEMETRY] ALT: 787ft | SPD: 417kts | HDG: 360° | PITCH: 3.5°
+[21:18:57.158] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:57.158] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:57.360] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:57.360] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:57.563] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:57.563] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[21:18:57.867] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:58.070] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:58.070] [LOW] [TELEMETRY] ALT: 773ft | SPD: 421kts | HDG: 360° | PITCH: -6.5°
+[21:18:58.273] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:58.374] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:58.577] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:58.679] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:58.883] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:59.086] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:59.086] [LOW] [TELEMETRY] ALT: 681ft | SPD: 425kts | HDG: 360° | PITCH: -18.5°
+[21:18:59.187] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:59.390] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:59.491] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:59.694] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:59.795] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:18:59.998] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:00.099] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:00.100] [LOW] [TELEMETRY] ALT: 497ft | SPD: 428kts | HDG: 360° | PITCH: -32.5°
+[21:19:00.303] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:00.405] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:00.506] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:00.710] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:00.811] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:00.912] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:01.116] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:01.116] [LOW] [TELEMETRY] ALT: 213ft | SPD: 431kts | HDG: 360° | PITCH: -45.0°
+[21:19:01.319] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:01.420] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:01.622] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:01.723] [INFO] [COMMANDS] SetPitch: Pitch down
+[21:19:01.826] [HIGH] [SYSTEMS] IMPACT WITH TERRAIN! CATASTROPHIC HULL FAILURE!
+[21:19:01.827] [CRITICAL] [DAMAGEMODEL] GAME OVER: Fatal impact with terrain.

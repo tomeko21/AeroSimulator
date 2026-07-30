@@ -1,0 +1,10 @@
+[13:20:43] [Info] [Aircraft] State transitioned from [GROUND] to [CRUISE]
+[13:20:43] [Critical] [Crew] MAYDAY MAYDAY MAYDAY — Emergency state declared.
+[13:20:43] [Critical] [Anomalies] MAYDAY, MAYDAY, MAYDAY! Emergency state declared.
+[13:20:43] [Info] [Aircraft] State transitioned from [CRUISE] to [EMERGENCY]
+[13:20:43] [Info] [Aircraft] State transitioned from [GROUND] to [TAXI]
+[13:20:43] [Info] [Aircraft] State transitioned from [TAXI] to [TAKEOFF]
+[13:20:43] [Info] [Aircraft] State transitioned from [GROUND] to [CRUISE]
+[13:20:43] [Critical] [Anomalies] !! ALERT: ENGINE 1 FLAME-OUT -- RPM decaying to zero !!
+[13:20:43] [Info] [Aircraft] State transitioned from [GROUND] to [TAKEOFF]
+[13:20:43] [Info] [Aircraft] State transitioned from [TAKEOFF] to [CLIMB]

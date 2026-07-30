@@ -1,0 +1,62 @@
+[11:17:29] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[11:17:30] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[11:17:32] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[11:17:33] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[11:17:34] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[11:17:35] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[11:17:36] [Low] [Telemetry] ALT: 0ft | SPD: 4kts | HDG: 360° | PITCH: 0.0°
+[11:17:37] [Low] [Telemetry] ALT: 0ft | SPD: 47kts | HDG: 360° | PITCH: 0.0°
+[11:17:38] [Low] [Telemetry] ALT: 0ft | SPD: 124kts | HDG: 360° | PITCH: 0.0°
+[11:17:39] [Low] [Telemetry] ALT: 0ft | SPD: 196kts | HDG: 360° | PITCH: 0.0°
+[11:17:40] [Low] [Telemetry] ALT: 0ft | SPD: 254kts | HDG: 360° | PITCH: 0.0°
+[11:17:41] [Low] [Telemetry] ALT: 0ft | SPD: 302kts | HDG: 360° | PITCH: 0.0°
+[11:17:42] [Low] [Telemetry] ALT: 0ft | SPD: 341kts | HDG: 360° | PITCH: 0.0°
+[11:17:43] [Low] [Telemetry] ALT: 0ft | SPD: 373kts | HDG: 360° | PITCH: 0.0°
+[11:17:44] [Low] [Telemetry] ALT: 0ft | SPD: 399kts | HDG: 360° | PITCH: 0.0°
+[11:17:45] [Low] [Telemetry] ALT: 0ft | SPD: 420kts | HDG: 360° | PITCH: 0.0°
+[11:17:46] [Low] [Telemetry] ALT: 0ft | SPD: 437kts | HDG: 360° | PITCH: 0.0°
+[11:17:47] [Low] [Telemetry] ALT: 0ft | SPD: 452kts | HDG: 360° | PITCH: -2.0°
+[11:17:48] [Low] [Telemetry] ALT: 0ft | SPD: 463kts | HDG: 360° | PITCH: 0.0°
+[11:17:49] [Low] [Telemetry] ALT: 14ft | SPD: 473kts | HDG: 360° | PITCH: 2.0°
+[11:17:50] [Low] [Telemetry] ALT: 54ft | SPD: 480kts | HDG: 360° | PITCH: 8.0°
+[11:17:51] [Low] [Telemetry] ALT: 160ft | SPD: 487kts | HDG: 360° | PITCH: 18.0°
+[11:17:52] [Low] [Telemetry] ALT: 361ft | SPD: 492kts | HDG: 360° | PITCH: 30.0°
+[11:17:53] [Low] [Telemetry] ALT: 658ft | SPD: 496kts | HDG: 360° | PITCH: 40.0°
+[11:17:54] [Low] [Telemetry] ALT: 1025ft | SPD: 500kts | HDG: 360° | PITCH: 45.0°
+[11:17:55] [Low] [Telemetry] ALT: 1401ft | SPD: 502kts | HDG: 360° | PITCH: 45.0°
+[11:17:56] [Info] [Aircraft] State transitioned from [GROUND] to [TAXI]
+[11:17:56] [Low] [Telemetry] ALT: 1617ft | SPD: 54kts | HDG: 360° | PITCH: -10.0°
+[11:17:57] [Info] [Aircraft] State transitioned from [TAXI] to [TAKEOFF]
+[11:17:57] [Info] [Aircraft] State transitioned from [TAKEOFF] to [CLIMB]
+[11:17:57] [Low] [Telemetry] ALT: 1593ft | SPD: 141kts | HDG: 360° | PITCH: -10.0°
+[11:17:58] [Low] [Telemetry] ALT: 1613ft | SPD: 209kts | HDG: 360° | PITCH: -10.0°
+[11:17:59] [Low] [Telemetry] ALT: 1623ft | SPD: 265kts | HDG: 360° | PITCH: -10.0°
+[11:18:00] [Low] [Telemetry] ALT: 1624ft | SPD: 311kts | HDG: 360° | PITCH: -10.0°
+[11:18:01] [Low] [Telemetry] ALT: 1619ft | SPD: 348kts | HDG: 360° | PITCH: -10.0°
+[11:18:02] [Low] [Telemetry] ALT: 1608ft | SPD: 379kts | HDG: 360° | PITCH: -10.0°
+[11:18:03] [Low] [Telemetry] ALT: 1592ft | SPD: 404kts | HDG: 360° | PITCH: -10.0°
+[11:18:04] [Low] [Telemetry] ALT: 1573ft | SPD: 424kts | HDG: 360° | PITCH: -10.0°
+[11:18:05] [Low] [Telemetry] ALT: 1551ft | SPD: 441kts | HDG: 360° | PITCH: -10.0°
+[11:18:06] [Low] [Telemetry] ALT: 1526ft | SPD: 454kts | HDG: 360° | PITCH: -10.0°
+[11:18:07] [Low] [Telemetry] ALT: 1500ft | SPD: 465kts | HDG: 360° | PITCH: -10.0°
+[11:18:08] [Low] [Telemetry] ALT: 1471ft | SPD: 474kts | HDG: 360° | PITCH: -10.0°
+[11:18:09] [Low] [Telemetry] ALT: 1441ft | SPD: 482kts | HDG: 360° | PITCH: -10.0°
+[11:18:10] [Low] [Telemetry] ALT: 1410ft | SPD: 488kts | HDG: 360° | PITCH: -10.0°
+[11:18:11] [Low] [Telemetry] ALT: 1379ft | SPD: 493kts | HDG: 360° | PITCH: -10.0°
+[11:18:12] [Low] [Telemetry] ALT: 1346ft | SPD: 497kts | HDG: 360° | PITCH: -10.0°
+[11:18:13] [Low] [Telemetry] ALT: 1313ft | SPD: 500kts | HDG: 360° | PITCH: -10.0°
+[11:18:14] [Low] [Telemetry] ALT: 1279ft | SPD: 503kts | HDG: 360° | PITCH: -10.0°
+[11:18:15] [Low] [Telemetry] ALT: 1245ft | SPD: 505kts | HDG: 360° | PITCH: -10.0°
+[11:18:16] [Low] [Telemetry] ALT: 1211ft | SPD: 507kts | HDG: 360° | PITCH: -10.0°
+[11:18:17] [Low] [Telemetry] ALT: 1176ft | SPD: 508kts | HDG: 360° | PITCH: -10.0°
+[11:18:18] [Low] [Telemetry] ALT: 1142ft | SPD: 510kts | HDG: 360° | PITCH: -10.0°
+[11:18:19] [Low] [Telemetry] ALT: 1101ft | SPD: 511kts | HDG: 360° | PITCH: -12.0°
+[11:18:20] [Low] [Telemetry] ALT: 1015ft | SPD: 511kts | HDG: 360° | PITCH: -20.0°
+[11:18:21] [Low] [Telemetry] ALT: 877ft | SPD: 512kts | HDG: 360° | PITCH: -22.0°
+[11:18:22] [Low] [Telemetry] ALT: 740ft | SPD: 513kts | HDG: 360° | PITCH: -22.0°
+[11:18:23] [Low] [Telemetry] ALT: 602ft | SPD: 513kts | HDG: 360° | PITCH: -22.0°
+[11:18:24] [Low] [Telemetry] ALT: 463ft | SPD: 513kts | HDG: 360° | PITCH: -22.0°
+[11:18:25] [Low] [Telemetry] ALT: 322ft | SPD: 514kts | HDG: 360° | PITCH: -24.0°
+[11:18:26] [Low] [Telemetry] ALT: 120ft | SPD: 514kts | HDG: 360° | PITCH: -30.0°
+[11:18:27] [High] [Systems] IMPACT WITH TERRAIN! CATASTROPHIC HULL FAILURE!
+[11:18:27] [Critical] [DamageModel] GAME OVER: Fatal impact with terrain.

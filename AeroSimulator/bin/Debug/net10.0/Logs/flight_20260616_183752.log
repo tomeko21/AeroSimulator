@@ -1,0 +1,9 @@
+[18:37:52] [Info] [Aircraft] State transitioned from [GROUND] to [TAXI]
+[18:37:53] [Low] [Telemetry] ALT: 0ft | SPD: 66kts | HDG: 360° | PITCH: 0.0°
+[18:37:54] [Info] [Aircraft] State transitioned from [TAXI] to [TAKEOFF]
+[18:37:54] [Low] [Telemetry] ALT: 1ft | SPD: 156kts | HDG: 360° | PITCH: 2.0°
+[18:37:55] [Info] [Aircraft] State transitioned from [TAKEOFF] to [LANDING]
+[18:37:55] [Low] [Telemetry] ALT: 54ft | SPD: 244kts | HDG: 360° | PITCH: -4.5°
+[18:37:56] [Low] [Telemetry] ALT: 2ft | SPD: 241kts | HDG: 360° | PITCH: -12.5°
+[18:37:56] [High] [Systems] CRASH LANDING - gear-down touchdown unstable: speed 241/250 kt, descent 3011/900 ft/min, pitch 14.5/12.0 deg
+[18:37:56] [Critical] [DamageModel] GAME OVER: gear-down touchdown unstable: speed 241/250 kt, descent 3011/900 ft/min, pitch 14.5/12.0 deg

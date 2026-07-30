@@ -1,0 +1,154 @@
+[12:21:05] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[12:21:06] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[12:21:07] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[12:21:08] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[12:21:09] [Info] [Aircraft] State transitioned from [GROUND] to [TAXI]
+[12:21:09] [Low] [Telemetry] ALT: 0ft | SPD: 36kts | HDG: 360° | PITCH: 0.0°
+[12:21:10] [Low] [Telemetry] ALT: 0ft | SPD: 108kts | HDG: 360° | PITCH: 0.0°
+[12:21:11] [Info] [Aircraft] State transitioned from [TAXI] to [TAKEOFF]
+[12:21:11] [Low] [Telemetry] ALT: 37ft | SPD: 202kts | HDG: 360° | PITCH: 7.5°
+[12:21:12] [Info] [Aircraft] State transitioned from [TAKEOFF] to [CLIMB]
+[12:21:12] [Low] [Telemetry] ALT: 117ft | SPD: 266kts | HDG: 360° | PITCH: 7.5°
+[12:21:14] [Low] [Telemetry] ALT: 203ft | SPD: 311kts | HDG: 360° | PITCH: 7.5°
+[12:21:15] [Low] [Telemetry] ALT: 299ft | SPD: 349kts | HDG: 360° | PITCH: 9.5°
+[12:21:16] [Low] [Telemetry] ALT: 415ft | SPD: 379kts | HDG: 360° | PITCH: 11.5°
+[12:21:17] [Low] [Telemetry] ALT: 540ft | SPD: 404kts | HDG: 360° | PITCH: 11.5°
+[12:21:18] [Low] [Telemetry] ALT: 670ft | SPD: 424kts | HDG: 360° | PITCH: 11.5°
+[12:21:19] [Low] [Telemetry] ALT: 811ft | SPD: 441kts | HDG: 360° | PITCH: 13.5°
+[12:21:20] [Low] [Telemetry] ALT: 959ft | SPD: 454kts | HDG: 360° | PITCH: 11.5°
+[12:21:21] [Low] [Telemetry] ALT: 1098ft | SPD: 462kts | HDG: 360° | PITCH: 11.5°
+[12:21:22] [Low] [Telemetry] ALT: 1233ft | SPD: 456kts | HDG: 360° | PITCH: 9.5°
+[12:21:23] [Low] [Telemetry] ALT: 1336ft | SPD: 444kts | HDG: 360° | PITCH: 5.5°
+[12:21:24] [Low] [Telemetry] ALT: 1413ft | SPD: 420kts | HDG: 360° | PITCH: 3.5°
+[12:21:25] [Low] [Telemetry] ALT: 1477ft | SPD: 400kts | HDG: 360° | PITCH: 1.5°
+[12:21:26] [Low] [Telemetry] ALT: 1537ft | SPD: 383kts | HDG: 360° | PITCH: 1.5°
+[12:21:27] [Low] [Telemetry] ALT: 1596ft | SPD: 370kts | HDG: 360° | PITCH: 1.5°
+[12:21:28] [Low] [Telemetry] ALT: 1655ft | SPD: 358kts | HDG: 360° | PITCH: 1.5°
+[12:21:29] [Low] [Telemetry] ALT: 1714ft | SPD: 349kts | HDG: 360° | PITCH: 1.5°
+[12:21:30] [Low] [Telemetry] ALT: 1773ft | SPD: 342kts | HDG: 360° | PITCH: 1.5°
+[12:21:31] [Low] [Telemetry] ALT: 1831ft | SPD: 336kts | HDG: 360° | PITCH: 1.5°
+[12:21:32] [Low] [Telemetry] ALT: 1889ft | SPD: 331kts | HDG: 360° | PITCH: 1.5°
+[12:21:33] [Low] [Telemetry] ALT: 1944ft | SPD: 320kts | HDG: 360° | PITCH: -0.5°
+[12:21:33] [Info] [Aircraft] State transitioned from [CLIMB] to [DESCENT]
+[12:21:34] [Low] [Telemetry] ALT: 1924ft | SPD: 293kts | HDG: 360° | PITCH: -4.5°
+[12:21:35] [Low] [Telemetry] ALT: 1873ft | SPD: 264kts | HDG: 360° | PITCH: -4.5°
+[12:21:36] [Low] [Telemetry] ALT: 1809ft | SPD: 240kts | HDG: 360° | PITCH: -14.5°
+[12:21:37] [Low] [Telemetry] ALT: 1717ft | SPD: 221kts | HDG: 360° | PITCH: -16.5°
+[12:21:38] [Low] [Telemetry] ALT: 1628ft | SPD: 205kts | HDG: 360° | PITCH: -16.5°
+[12:21:39] [Low] [Telemetry] ALT: 1540ft | SPD: 192kts | HDG: 360° | PITCH: -18.5°
+[12:21:40] [Low] [Telemetry] ALT: 1452ft | SPD: 182kts | HDG: 360° | PITCH: -18.5°
+[12:21:40] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:40] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:40] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:40] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:40] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:40] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:40] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:40] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:41] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:41] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:41] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:41] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:41] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:41] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:41] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:41] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:41] [Low] [Telemetry] ALT: 1368ft | SPD: 169kts | HDG: 360° | PITCH: -20.5°
+[12:21:41] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:41] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:41] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:41] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:41] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:41] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:41] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:41] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:41] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:41] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:42] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:42] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:42] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:42] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:42] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:42] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:42] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:42] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:42] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:42] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:42] [Low] [Telemetry] ALT: 1266ft | SPD: 158kts | HDG: 360° | PITCH: -32.5°
+[12:21:42] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:42] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:42] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:42] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:42] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:42] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:42] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:42] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:42] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:42] [Info] [Aircraft] State transitioned from [LANDING] to [DESCENT]
+[12:21:43] [Info] [Aircraft] State transitioned from [DESCENT] to [LANDING]
+[12:21:43] [Low] [Telemetry] ALT: 1163ft | SPD: 151kts | HDG: 360° | PITCH: -32.5°
+[12:21:44] [Low] [Telemetry] ALT: 1079ft | SPD: 149kts | HDG: 360° | PITCH: -32.5°
+[12:21:45] [Low] [Telemetry] ALT: 995ft | SPD: 148kts | HDG: 360° | PITCH: -32.5°
+[12:21:46] [Low] [Telemetry] ALT: 911ft | SPD: 146kts | HDG: 360° | PITCH: -32.5°
+[12:21:47] [Low] [Telemetry] ALT: 831ft | SPD: 145kts | HDG: 360° | PITCH: -28.5°
+[12:21:48] [Low] [Telemetry] ALT: 776ft | SPD: 137kts | HDG: 360° | PITCH: -16.5°
+[12:21:49] [Low] [Telemetry] ALT: 749ft | SPD: 136kts | HDG: 360° | PITCH: -4.5°
+[12:21:50] [Low] [Telemetry] ALT: 735ft | SPD: 137kts | HDG: 360° | PITCH: -4.5°
+[12:21:51] [Low] [Telemetry] ALT: 717ft | SPD: 138kts | HDG: 360° | PITCH: -6.5°
+[12:21:52] [Low] [Telemetry] ALT: 698ft | SPD: 142kts | HDG: 360° | PITCH: -6.5°
+[12:21:53] [Low] [Telemetry] ALT: 679ft | SPD: 151kts | HDG: 360° | PITCH: -6.5°
+[12:21:54] [Low] [Telemetry] ALT: 658ft | SPD: 159kts | HDG: 360° | PITCH: -6.5°
+[12:21:55] [Low] [Telemetry] ALT: 637ft | SPD: 165kts | HDG: 360° | PITCH: -6.5°
+[12:21:56] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[12:21:56] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[12:21:56] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[12:21:56] [Low] [Telemetry] ALT: 617ft | SPD: 167kts | HDG: 360° | PITCH: -1.5°
+[12:21:56] [Info] [Anomalies] AUTO-LAND ENGAGED - aircraft will stabilize final approach
+[12:21:57] [Low] [Telemetry] ALT: 599ft | SPD: 165kts | HDG: 360° | PITCH: -1.5°
+[12:21:58] [Low] [Telemetry] ALT: 582ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:21:59] [Low] [Telemetry] ALT: 565ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:00] [Low] [Telemetry] ALT: 547ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:01] [Low] [Telemetry] ALT: 530ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:02] [Low] [Telemetry] ALT: 512ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:03] [Low] [Telemetry] ALT: 495ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:04] [Low] [Telemetry] ALT: 478ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:05] [Low] [Telemetry] ALT: 460ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:06] [Low] [Telemetry] ALT: 443ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:07] [Low] [Telemetry] ALT: 426ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:08] [Low] [Telemetry] ALT: 408ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:09] [Low] [Telemetry] ALT: 391ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:10] [Low] [Telemetry] ALT: 373ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:11] [Low] [Telemetry] ALT: 356ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:12] [Low] [Telemetry] ALT: 339ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:13] [Low] [Telemetry] ALT: 321ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:14] [Low] [Telemetry] ALT: 304ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:15] [Low] [Telemetry] ALT: 286ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:16] [Low] [Telemetry] ALT: 269ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:17] [Low] [Telemetry] ALT: 252ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:18] [Low] [Telemetry] ALT: 234ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:19] [Low] [Telemetry] ALT: 217ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:20] [Info] [Anomalies] WEATHER UPDATE: CROSSWIND
+[12:22:20] [Low] [Telemetry] ALT: 200ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:21] [Low] [Telemetry] ALT: 182ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:23] [Low] [Telemetry] ALT: 165ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:24] [Low] [Telemetry] ALT: 147ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:25] [Low] [Telemetry] ALT: 130ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:26] [Low] [Telemetry] ALT: 113ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:27] [Low] [Telemetry] ALT: 95ft | SPD: 164kts | HDG: 360° | PITCH: -1.5°
+[12:22:28] [Low] [Telemetry] ALT: 78ft | SPD: 162kts | HDG: 360° | PITCH: 2.0°
+[12:22:29] [Low] [Telemetry] ALT: 72ft | SPD: 147kts | HDG: 360° | PITCH: 2.0°
+[12:22:30] [Low] [Telemetry] ALT: 66ft | SPD: 143kts | HDG: 360° | PITCH: 2.0°
+[12:22:31] [Low] [Telemetry] ALT: 60ft | SPD: 141kts | HDG: 360° | PITCH: 2.0°
+[12:22:32] [Low] [Telemetry] ALT: 53ft | SPD: 141kts | HDG: 360° | PITCH: 2.0°
+[12:22:33] [Low] [Telemetry] ALT: 47ft | SPD: 140kts | HDG: 360° | PITCH: 2.0°
+[12:22:34] [Low] [Telemetry] ALT: 41ft | SPD: 140kts | HDG: 360° | PITCH: 2.0°
+[12:22:35] [Low] [Telemetry] ALT: 34ft | SPD: 140kts | HDG: 360° | PITCH: 2.0°
+[12:22:36] [Low] [Telemetry] ALT: 28ft | SPD: 140kts | HDG: 360° | PITCH: 2.0°
+[12:22:37] [Low] [Telemetry] ALT: 21ft | SPD: 140kts | HDG: 360° | PITCH: 2.0°
+[12:22:38] [Low] [Telemetry] ALT: 15ft | SPD: 140kts | HDG: 360° | PITCH: 2.0°
+[12:22:39] [Low] [Telemetry] ALT: 9ft | SPD: 140kts | HDG: 360° | PITCH: 2.0°
+[12:22:40] [Low] [Telemetry] ALT: 2ft | SPD: 140kts | HDG: 360° | PITCH: 2.0°
+[12:22:40] [Info] [Aircraft] State transitioned from [LANDING] to [GROUND]
+[12:22:40] [Info] [Aircraft] State transitioned from [GROUND] to [LANDING]
+[12:22:40] [Info] [Aircraft] State transitioned from [LANDING] to [GROUND]
+[12:22:40] [Info] [Landing] SAFE TOUCHDOWN (GEAR DOWN) - 140 kt, VS -140 ft/min, pitch 2.0 deg, roll 0.0 deg.

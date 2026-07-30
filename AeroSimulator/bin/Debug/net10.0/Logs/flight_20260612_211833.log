@@ -1,0 +1,36 @@
+[21:18:34] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[21:18:35] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[21:18:36] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[21:18:37] [Low] [Telemetry] ALT: 0ft | SPD: 0kts | HDG: 360° | PITCH: 0.0°
+[21:18:38] [Low] [Telemetry] ALT: 0ft | SPD: 6kts | HDG: 360° | PITCH: 0.0°
+[21:18:39] [Low] [Telemetry] ALT: 0ft | SPD: 57kts | HDG: 360° | PITCH: 0.0°
+[21:18:40] [Info] [Aircraft] State transitioned from [GROUND] to [TAXI]
+[21:18:40] [Low] [Telemetry] ALT: 0ft | SPD: 72kts | HDG: 360° | PITCH: 0.0°
+[21:18:41] [Info] [Aircraft] State transitioned from [TAXI] to [TAKEOFF]
+[21:18:41] [Low] [Telemetry] ALT: 7ft | SPD: 165kts | HDG: 360° | PITCH: 7.5°
+[21:18:42] [Low] [Telemetry] ALT: 84ft | SPD: 251kts | HDG: 360° | PITCH: 7.5°
+[21:18:43] [Critical] [Aircraft] MAYDAY: Emergency state declared.
+[21:18:43] [Critical] [Anomalies] MAYDAY, MAYDAY, MAYDAY! Emergency state declared.
+[21:18:43] [Info] [Aircraft] State transitioned from [TAKEOFF] to [EMERGENCY]
+[21:18:43] [Low] [Telemetry] ALT: 160ft | SPD: 317kts | HDG: 360° | PITCH: 7.5°
+[21:18:43] [Critical] [Anomalies] CRITICAL: FLIGHT ENVELOPE COMPROMISED. MANUAL CONTROL ONLY.
+[21:18:43] [Info] [Aircraft] State transitioned from [EMERGENCY] to [CRITICAL]
+[21:18:44] [Low] [Telemetry] ALT: 201ft | SPD: 340kts | HDG: 360° | PITCH: 7.5°
+[21:18:45] [Low] [Telemetry] ALT: 245ft | SPD: 357kts | HDG: 360° | PITCH: 7.5°
+[21:18:46] [Low] [Telemetry] ALT: 291ft | SPD: 370kts | HDG: 360° | PITCH: 7.5°
+[21:18:47] [Low] [Telemetry] ALT: 338ft | SPD: 383kts | HDG: 360° | PITCH: 7.5°
+[21:18:48] [Low] [Telemetry] ALT: 386ft | SPD: 394kts | HDG: 360° | PITCH: 7.5°
+[21:18:49] [Low] [Telemetry] ALT: 436ft | SPD: 403kts | HDG: 360° | PITCH: 7.5°
+[21:18:50] [Low] [Telemetry] ALT: 487ft | SPD: 410kts | HDG: 360° | PITCH: 7.5°
+[21:18:51] [Low] [Telemetry] ALT: 539ft | SPD: 416kts | HDG: 360° | PITCH: 7.5°
+[21:18:52] [Low] [Telemetry] ALT: 591ft | SPD: 420kts | HDG: 360° | PITCH: 7.5°
+[21:18:54] [Low] [Telemetry] ALT: 644ft | SPD: 421kts | HDG: 360° | PITCH: 7.5°
+[21:18:55] [Low] [Telemetry] ALT: 695ft | SPD: 407kts | HDG: 360° | PITCH: 7.5°
+[21:18:56] [Low] [Telemetry] ALT: 747ft | SPD: 411kts | HDG: 360° | PITCH: 7.5°
+[21:18:57] [Low] [Telemetry] ALT: 787ft | SPD: 417kts | HDG: 360° | PITCH: 3.5°
+[21:18:58] [Low] [Telemetry] ALT: 773ft | SPD: 421kts | HDG: 360° | PITCH: -6.5°
+[21:18:59] [Low] [Telemetry] ALT: 681ft | SPD: 425kts | HDG: 360° | PITCH: -18.5°
+[21:19:00] [Low] [Telemetry] ALT: 497ft | SPD: 428kts | HDG: 360° | PITCH: -32.5°
+[21:19:01] [Low] [Telemetry] ALT: 213ft | SPD: 431kts | HDG: 360° | PITCH: -45.0°
+[21:19:01] [High] [Systems] IMPACT WITH TERRAIN! CATASTROPHIC HULL FAILURE!
+[21:19:01] [Critical] [DamageModel] GAME OVER: Fatal impact with terrain.

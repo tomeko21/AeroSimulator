@@ -1,0 +1,55 @@
+================================================================================
+                  BLACKBOX FLIGHT DATA RECORDER DUMP
+                  TIMESTAMP: 6/16/2026 6:37:59 PM
+================================================================================
+[18:37:52.656] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:52.658] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:52.658] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:52.658] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:52.665] [INFO] [AIRCRAFT] State transitioned from [GROUND] to [TAXI]
+[18:37:52.958] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:53.161] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:53.262] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:53.465] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:53.567] [INFO] [COMMANDS] SetPitch: Pitch up
+[18:37:53.567] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:53.567] [LOW] [TELEMETRY] ALT: 0ft | SPD: 66kts | HDG: 360° | PITCH: 0.0°
+[18:37:53.772] [INFO] [COMMANDS] SetPitch: Pitch up
+[18:37:53.772] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:53.974] [INFO] [COMMANDS] SetPitch: Pitch up
+[18:37:53.974] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:54.076] [INFO] [COMMANDS] SetPitch: Pitch up
+[18:37:54.076] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:54.177] [INFO] [COMMANDS] SetPitch: Pitch up
+[18:37:54.178] [INFO] [AIRCRAFT] State transitioned from [TAXI] to [TAKEOFF]
+[18:37:54.279] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:54.380] [INFO] [COMMANDS] SetPitch: Pitch up
+[18:37:54.482] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:54.585] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:54.585] [LOW] [TELEMETRY] ALT: 1ft | SPD: 156kts | HDG: 360° | PITCH: 2.0°
+[18:37:54.686] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:54.787] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:54.787] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:54.989] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:54.989] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:55.091] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:55.192] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:55.293] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:55.293] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:55.394] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:55.494] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:55.494] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:55.598] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:55.599] [INFO] [AIRCRAFT] State transitioned from [TAKEOFF] to [LANDING]
+[18:37:55.599] [LOW] [TELEMETRY] ALT: 54ft | SPD: 244kts | HDG: 360° | PITCH: -4.5°
+[18:37:55.700] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:55.802] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:55.802] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:55.903] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:56.004] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:56.105] [INFO] [COMMANDS] SetThrottle: Throttle increased
+[18:37:56.105] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:56.613] [LOW] [TELEMETRY] ALT: 2ft | SPD: 241kts | HDG: 360° | PITCH: -12.5°
+[18:37:56.714] [INFO] [COMMANDS] SetPitch: Pitch down
+[18:37:56.715] [HIGH] [SYSTEMS] CRASH LANDING - gear-down touchdown unstable: speed 241/250 kt, descent 3011/900 ft/min, pitch 14.5/12.0 deg
+[18:37:56.716] [CRITICAL] [DAMAGEMODEL] GAME OVER: gear-down touchdown unstable: speed 241/250 kt, descent 3011/900 ft/min, pitch 14.5/12.0 deg
